@@ -1,0 +1,1126 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/parentalite-fr.jpg",
+      "etape": "fichiers",
+      "page": "accompagnement-parental.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/accueil-fr.jpg",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/kinesiologie-fr.jpg",
+      "etape": "fichiers",
+      "page": "kinesiologie.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/raconte-moi-mon-histoire-fr.jpg",
+      "etape": "fichiers",
+      "page": "raconte-moi-mon-histoire.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/rendez-vous-fr.jpg",
+      "etape": "fichiers",
+      "page": "rendez-vous.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.avis-grille > div.avis-chiffres:nth-of-type(1) > p.avis-note:nth-of-type(3) > strong.chiffre « 5/5 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.avis-grille > div.avis-chiffres:nth-of-type(1) > p.avis-nombre:nth-of-type(2) > strong.chiffre « 91 »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "portrait-2 (faible, faible, 37 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.qui-portrait:nth-of-type(1) > figure.media.qui-media > picture > img « Portrait de Ludivine Martins »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "page large de 1991 px pour un écran de 1560 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#valeurs > div > p:nth-of-type(1) > span:nth-of-type(11) « Bienveillance »",
+      "lieux": [
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "dépasse aussi à droite",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#valeurs > div > p:nth-of-type(1) > span.valeurs-noeud:nth-of-type(12) « ∞ »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "dépasse aussi à droite",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#valeurs > div > p:nth-of-type(2) > span:nth-of-type(13) « Confiance »",
+      "lieux": [
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "dépasse aussi à droite",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#valeurs > div > p:nth-of-type(2) > span.valeurs-noeud:nth-of-type(14) « ∞ »",
+      "lieux": [
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "page large de 1847 px pour un écran de 1280 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#valeurs > div > p:nth-of-type(1) > span.italique:nth-of-type(9) « Non-jugement »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "dépasse aussi à droite",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#valeurs > div > p:nth-of-type(1) > span.valeurs-noeud:nth-of-type(10) « ∞ »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "dépasse aussi à droite",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#valeurs > div > p:nth-of-type(1) > span:nth-of-type(11) « Bienveillance »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#soins > ul.soins-grille > li.soin:nth-of-type(1) « Illustration générée Accompagnement parental 75 €  »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "ul.soins-grille > li.soin:nth-of-type(1) > div.soin-texte > h3 « Accompagnement parental »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : titre hors de l’écran",
+      "detail": "haut 356 px, bas 543 px, zone 65–490 px",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.ouv-plein-texte > div.ouv-plein-carte > h1.ouv-titre.ouv-titre--page « Un espace pour souffler et se retrouver. »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.ouv-plein-carte > div.ouv-actions > p.ouv-boutons:nth-of-type(1) > a.bouton « Prendre rendez-vous »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.ouv-plein-texte > div.ouv-plein-carte > div.ouv-actions > p.info-cle:nth-of-type(2) « Séance 1 h à 1 h 15 · 75 € »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.conteneur.ouv-plein-texte > div.ouv-plein-carte > p.surtitre:nth-of-type(1) « Accompagnement parental à Rouen »",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > figure.media.ouv-plein-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#seance > div > p.seance-mots:nth-of-type(1) « Une séance, en douceur. »",
+      "lieux": [
+        "1000×560 épinglé",
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#seance > div > p.seance-mots:nth-of-type(1) « Une séance, en douceur. »",
+      "lieux": [
+        "1000×560 épinglé",
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#seance > div > p.seance-mots:nth-of-type(1) « Une séance, en douceur. »",
+      "lieux": [
+        "1000×560 épinglé",
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou effet du projet marqué data-effet)",
+      "etape": "mouvement",
+      "page": "/accompagnement-parental",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut.ouv-plein.ecran",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "rendez-vous.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "beauté des images",
+      "detail": "4 image(s) sans note de beauté dans plan-images.json (« beaute » de 1 à 5, puis produire.mjs) : portrait, portrait-2, cabinet, salle-attente",
+      "etape": "fichiers",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#trois-temps « Comment ça se passe Trois temps, à votre rythme. 1 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#avis « Ils en parlent 91 avis 5/5 note moyenne sur Resali »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.consulter-cartes > li.consulter-carte:nth-of-type(1) > figure.media.consulter-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.consulter-cartes > li.consulter-carte:nth-of-type(2) > figure.media.consulter-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.consulter-cartes > li.consulter-carte:nth-of-type(3) > figure.media.consulter-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.approches-grille:nth-of-type(2) > article.approche:nth-of-type(1) > figure.media.approche-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.approches-grille:nth-of-type(2) > article.approche.approche--b:nth-of-type(2) > figure.media.approche-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#seance > div > figure.media.seance-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.ages-rangee > li.age:nth-of-type(1) > figure.media.age-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.ages-rangee > li.age:nth-of-type(2) > figure.media.age-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.ages-rangee > li.age:nth-of-type(3) > figure.media.age-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.ages-rangee > li.age:nth-of-type(4) > figure.media.age-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.ages-rangee > li.age:nth-of-type(5) > figure.media.age-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.ages-rangee > li.age:nth-of-type(6) > figure.media.age-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.soins-grille > li.soin:nth-of-type(1) > figure.media.soin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.soins-grille > li.soin:nth-of-type(2) > figure.media.soin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.soins-grille > li.soin:nth-of-type(3) > figure.media.soin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.soins-grille > li.soin:nth-of-type(4) > figure.media.soin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#moments « Les moments difficiles Quand le quotidien devient  »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#etapes « Comment on avance Trois étapes, ensemble. 1 État d »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#temoignages « Témoignages Ils sont venus souffler un peu. « Les  »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#rendez-vous-final « Et si vous preniez ce temps ? Une séance d’1 h à 1 »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-plein-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/accompagnement-parental",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#outils > figure.media.outils-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/kinesiologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#motifs « Pour quoi consulter ? Ce qui amène au cabinet. Émo »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/kinesiologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#deroule « Le déroulé Une séance pas à pas. 1 Un premier écha »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/kinesiologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tarifs « Durée et tarifs Deux formats de séance. Nourrisson »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/kinesiologie",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#rendez-vous-final « On en parle ? Un premier échange permet de voir en »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/kinesiologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-scindee-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/kinesiologie",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#principe > figure.media.cause-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/raconte-moi-mon-histoire",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#principe « Le principe « Dès la conception, un bébé est une v »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/raconte-moi-mon-histoire",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#seance « La séance Une heure, ensemble. Un seul enfant par  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/raconte-moi-mon-histoire",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#rendez-vous-final « Racontez-moi. Une question sur l’approche, l’âge d »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/raconte-moi-mon-histoire",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#supports > figure.media.supports-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/raconte-moi-mon-histoire",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#pour-qui > div.pour-grille:nth-of-type(2) > figure.media.pour-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#message « Par message Trois questions, et c’est envoyé. 1. P »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tarifs « Tarifs Toutes les séances. Kinésiologie, adulte 1  »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/rendez-vous",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#infos « Bon à savoir Infos pratiques. Paiement Espèces, ch »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/rendez-vous",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.fpe__carton > form.fpe__form > div.fpe__progression:nth-of-type(1) > p.fpe__etat « ÉTAPE 1 SUR 4 · POUR QUI »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/rendez-vous",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#tarifs « Tarifs Toutes les séances. Séance Durée Tarif Kiné »",
+      "lieux": [
+        "1366×768 normal",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 76 ms (différence 21 %) (films/retour-arrière-1366.png)",
+      "etape": "films",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "retour arrière",
+      "lieux": [
+        "1366×768 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "rangee : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ul.ages-rangee",
+      "lieux": [
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 30,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 5,
+    "liens et boutons": 5,
+    "liens profonds": 13,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 5,
+    "tient dans l’écran": 2,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 4,
+    "souris immobile": 5,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 4 étape(s) notée(s), 24 min de travail pour 35 min de budget, 8 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /, /accompagnement-parental, /kinesiologie, /raconte-moi-mon-histoire, /rendez-vous.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2747 ms depuis le premier octet",
+    "Ouverture /accompagnement-parental (1366×768) : 2690 ms depuis le premier octet",
+    "Ouverture /kinesiologie (1366×768) : 2665 ms depuis le premier octet",
+    "Ouverture /raconte-moi-mon-histoire (1366×768) : 2748 ms depuis le premier octet",
+    "Ouverture /rendez-vous (1366×768) : 2798 ms depuis le premier octet",
+    "film de l'ouverture /rendez-vous 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture / (390×844) : 2741 ms depuis le premier octet",
+    "Ouverture /accompagnement-parental (390×844) : 2689 ms depuis le premier octet",
+    "film de l'ouverture /accompagnement-parental 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /kinesiologie (390×844) : 2706 ms depuis le premier octet",
+    "film de l'ouverture /kinesiologie 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /raconte-moi-mon-histoire (390×844) : 2755 ms depuis le premier octet",
+    "Ouverture /rendez-vous (390×844) : 2848 ms depuis le premier octet",
+    "Bords de l’écran : 417 images d’intro, 16 de voile et 160 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran /accompagnement-parental : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /kinesiologie : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /raconte-moi-mon-histoire : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /rendez-vous : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 483, tâche la plus longue 0 ms",
+    "Fluidité /accompagnement-parental 1366×768 (molette) : 0 % d'images lentes sur 223, tâche la plus longue 0 ms",
+    "Fluidité /kinesiologie 1366×768 (molette) : 0 % d'images lentes sur 237, tâche la plus longue 0 ms",
+    "Fluidité /raconte-moi-mon-histoire 1366×768 (molette) : 0 % d'images lentes sur 278, tâche la plus longue 0 ms",
+    "Fluidité /rendez-vous 1366×768 (molette) : 0 % d'images lentes sur 229, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1372, tâche la plus longue 0 ms",
+    "Fluidité /accompagnement-parental 390×844 (doigt) : 0 % d'images lentes sur 1369, tâche la plus longue 0 ms",
+    "Fluidité /kinesiologie 390×844 (doigt) : 0 % d'images lentes sur 1360, tâche la plus longue 0 ms",
+    "Fluidité /raconte-moi-mon-histoire 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "Fluidité /rendez-vous 390×844 (doigt) : 0 % d'images lentes sur 1358, tâche la plus longue 0 ms",
+    "Vitesse / : 0.42 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /accompagnement-parental : 0.29 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /kinesiologie : 0.30 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /raconte-moi-mon-histoire : 0.33 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /rendez-vous : 0.33 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 5 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en vague"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

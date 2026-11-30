@@ -1,0 +1,17 @@
+{
+ "id": "20261130-175652-standard-partiel",
+ "date": "2026-11-30T17:59:30.890Z",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "ecran"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 18,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

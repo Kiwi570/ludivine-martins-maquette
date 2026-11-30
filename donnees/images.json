@@ -1,0 +1,2000 @@
+{
+  "portrait": {
+    "nom": "portrait",
+    "source": "recu/site/portrait.jpg",
+    "role": "portrait",
+    "alt": "Ludivine Martins, kinésiologue, souriante",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "86dad995b70aca7d",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 921,
+      "height": 1151,
+      "source": [
+        921,
+        1151
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "921 px de large",
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "portrait-480.webp",
+      "portrait-800.webp"
+    ],
+    "poids": {
+      "portrait-480.webp": 14178,
+      "portrait-800.webp": 26950
+    },
+    "media": "c.media({ nom: 'portrait', alt: \"Ludivine Martins, kinésiologue, souriante\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "portrait-2": {
+    "nom": "portrait-2",
+    "source": "recu/site/portrait-2.jpg",
+    "role": "portrait",
+    "alt": "Ludivine Martins en séance avec une cliente, au cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "da0951da09893408",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1056
+    ],
+    "mobile": null,
+    "cadrage": "45% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1248,
+      "height": 1560,
+      "source": [
+        1320,
+        1560
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "portrait-2-480.webp",
+      "portrait-2-800.webp",
+      "portrait-2-1056.webp"
+    ],
+    "poids": {
+      "portrait-2-480.webp": 22314,
+      "portrait-2-800.webp": 51714,
+      "portrait-2-1056.webp": 78288
+    },
+    "media": "c.media({ nom: 'portrait-2', alt: \"Ludivine Martins en séance avec une cliente, au cabinet\", cadrage: '45% 51%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "cabinet": {
+    "nom": "cabinet",
+    "source": "recu/site/cabinet.jpg",
+    "role": "galerie",
+    "alt": "Le cabinet : table de soin, grande fenêtre en arc, parquet clair",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "07c7bf0cdff0c945",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "37% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 6.7,
+      "l": 87.5,
+      "h": 93.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "cabinet-1024.webp",
+      "cabinet-1168.webp",
+      "cabinet-1600.webp"
+    ],
+    "poids": {
+      "cabinet-1024.webp": 88720,
+      "cabinet-1168.webp": 108876,
+      "cabinet-1600.webp": 165510
+    },
+    "media": "c.media({ nom: 'cabinet', alt: \"Le cabinet : table de soin, grande fenêtre en arc, parquet clair\", cadrage: '37% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "salle-attente": {
+    "nom": "salle-attente",
+    "source": "recu/site/salle-attente.jpg",
+    "role": "galerie",
+    "alt": "La salle d'attente du cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b0a7a2c48faec5c7",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "45% 63%",
+    "sujet": {
+      "x": 3.1,
+      "y": 20.8,
+      "l": 84.4,
+      "h": 79.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-attente-1024.webp",
+      "salle-attente-1168.webp",
+      "salle-attente-1600.webp"
+    ],
+    "poids": {
+      "salle-attente-1024.webp": 53420,
+      "salle-attente-1168.webp": 64830,
+      "salle-attente-1600.webp": 102644
+    },
+    "media": "c.media({ nom: 'salle-attente', alt: \"La salle d'attente du cabinet\", cadrage: '45% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "mains": {
+    "nom": "mains",
+    "source": "recu/site/mains.jpg",
+    "role": "galerie",
+    "alt": "Une main posée sur un avant-bras, sur fond bleu canard",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6662a826649d15b3",
+    "ratio": "4:3",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 29.1,
+      "l": 100,
+      "h": 45.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 3,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1503
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mains-1024.webp",
+      "mains-1168.webp",
+      "mains-1600.webp"
+    ],
+    "poids": {
+      "mains-1024.webp": 40404,
+      "mains-1168.webp": 56912,
+      "mains-1600.webp": 121870
+    },
+    "media": "c.media({ nom: 'mains', alt: \"Une main posée sur un avant-bras, sur fond bleu canard\", cadrage: '49% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "logo-ludivine": {
+    "nom": "logo-ludivine",
+    "source": "recu/site/logo.png",
+    "role": "logo",
+    "alt": "Ludivine Martins, kinésiologue, équilibre et mieux-être",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "69444a1c50176da3",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-ludivine-240.webp",
+      "logo-ludivine-480.webp"
+    ],
+    "poids": {
+      "logo-ludivine-240.webp": 20996,
+      "logo-ludivine-480.webp": 51472
+    },
+    "media": "c.media({ nom: 'logo-ludivine', alt: \"Ludivine Martins, kinésiologue, équilibre et mieux-être\", sizes: '240px' })"
+  },
+  "grok/accueil-seance": {
+    "nom": "grok/accueil-seance",
+    "source": "recu/grok/accueil-seance.jpg",
+    "role": "section-fond",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "4052deb7f8ed95da",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "44% 62%"
+    },
+    "cadrage": "67% 58%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 93.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-seance-640.webp",
+      "grok/accueil-seance-1280.webp",
+      "grok/accueil-seance-1920.webp",
+      "grok/accueil-seance-2560.webp",
+      "grok/accueil-seance-mobile-640.webp",
+      "grok/accueil-seance-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-seance-640.webp": 18462,
+      "grok/accueil-seance-1280.webp": 57888,
+      "grok/accueil-seance-1920.webp": 101562,
+      "grok/accueil-seance-2560.webp": 145078,
+      "grok/accueil-seance-mobile-640.webp": 67458,
+      "grok/accueil-seance-mobile-1080.webp": 156804
+    },
+    "media": "c.media({ nom: 'grok/accueil-seance', alt: \"\", cadrage: '67% 58%', cadrageMobile: '44% 62%', sizes: '100vw' })"
+  },
+  "grok/consulter-adulte": {
+    "nom": "grok/consulter-adulte",
+    "source": "recu/grok/consulter-adulte.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 3,
+    "empreinte": "be4af342bf56e06e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 90.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 264,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/consulter-adulte-1024.webp",
+      "grok/consulter-adulte-1168.webp",
+      "grok/consulter-adulte-1600.webp"
+    ],
+    "poids": {
+      "grok/consulter-adulte-1024.webp": 111894,
+      "grok/consulter-adulte-1168.webp": 134238,
+      "grok/consulter-adulte-1600.webp": 194764
+    },
+    "media": "c.media({ nom: 'grok/consulter-adulte', alt: \"\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/consulter-enfant": {
+    "nom": "grok/consulter-enfant",
+    "source": "recu/grok/consulter-enfant.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1ab30bdcc561a792",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "42% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 244,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/consulter-enfant-1024.webp",
+      "grok/consulter-enfant-1168.webp",
+      "grok/consulter-enfant-1600.webp"
+    ],
+    "poids": {
+      "grok/consulter-enfant-1024.webp": 134880,
+      "grok/consulter-enfant-1168.webp": 163084,
+      "grok/consulter-enfant-1600.webp": 229636
+    },
+    "media": "c.media({ nom: 'grok/consulter-enfant', alt: \"\", cadrage: '42% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/consulter-poids": {
+    "nom": "grok/consulter-poids",
+    "source": "recu/grok/consulter-poids.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7a6d8f5ef9e66102",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/consulter-poids-1024.webp",
+      "grok/consulter-poids-1168.webp",
+      "grok/consulter-poids-1600.webp"
+    ],
+    "poids": {
+      "grok/consulter-poids-1024.webp": 103096,
+      "grok/consulter-poids-1168.webp": 124942,
+      "grok/consulter-poids-1600.webp": 181130
+    },
+    "media": "c.media({ nom: 'grok/consulter-poids', alt: \"\", cadrage: '54% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/pilier-kinesio": {
+    "nom": "grok/pilier-kinesio",
+    "source": "recu/grok/pilier-kinesio.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "dcce27a33713227e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 264,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pilier-kinesio-1024.webp",
+      "grok/pilier-kinesio-1168.webp",
+      "grok/pilier-kinesio-1600.webp"
+    ],
+    "poids": {
+      "grok/pilier-kinesio-1024.webp": 103612,
+      "grok/pilier-kinesio-1168.webp": 123236,
+      "grok/pilier-kinesio-1600.webp": 177452
+    },
+    "media": "c.media({ nom: 'grok/pilier-kinesio', alt: \"\", cadrage: '44% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/pilier-raconte": {
+    "nom": "grok/pilier-raconte",
+    "source": "recu/grok/pilier-raconte.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "fa17997754835043",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 66,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pilier-raconte-1024.webp",
+      "grok/pilier-raconte-1168.webp",
+      "grok/pilier-raconte-1600.webp"
+    ],
+    "poids": {
+      "grok/pilier-raconte-1024.webp": 207680,
+      "grok/pilier-raconte-1168.webp": 248870,
+      "grok/pilier-raconte-1600.webp": 276212
+    },
+    "media": "c.media({ nom: 'grok/pilier-raconte', alt: \"\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/ages-bebe": {
+    "nom": "grok/ages-bebe",
+    "source": "recu/grok/ages-bebe.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "473c8d4e873cdfbf",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 52%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 90.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ages-bebe-1024.webp",
+      "grok/ages-bebe-1168.webp",
+      "grok/ages-bebe-1600.webp"
+    ],
+    "poids": {
+      "grok/ages-bebe-1024.webp": 108768,
+      "grok/ages-bebe-1168.webp": 128934,
+      "grok/ages-bebe-1600.webp": 178974
+    },
+    "media": "c.media({ nom: 'grok/ages-bebe', alt: \"\", cadrage: '54% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/ages-enfant": {
+    "nom": "grok/ages-enfant",
+    "source": "recu/grok/ages-enfant.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "aacd62f4421c1903",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ages-enfant-1024.webp",
+      "grok/ages-enfant-1168.webp",
+      "grok/ages-enfant-1600.webp"
+    ],
+    "poids": {
+      "grok/ages-enfant-1024.webp": 88932,
+      "grok/ages-enfant-1168.webp": 105524,
+      "grok/ages-enfant-1600.webp": 159604
+    },
+    "media": "c.media({ nom: 'grok/ages-enfant', alt: \"\", cadrage: '53% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/ages-ado": {
+    "nom": "grok/ages-ado",
+    "source": "recu/grok/ages-ado.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "bac96e8135c74109",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 46,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ages-ado-1024.webp",
+      "grok/ages-ado-1168.webp",
+      "grok/ages-ado-1600.webp"
+    ],
+    "poids": {
+      "grok/ages-ado-1024.webp": 58734,
+      "grok/ages-ado-1168.webp": 71566,
+      "grok/ages-ado-1600.webp": 107670
+    },
+    "media": "c.media({ nom: 'grok/ages-ado', alt: \"\", cadrage: '54% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/ages-adulte": {
+    "nom": "grok/ages-adulte",
+    "source": "recu/grok/ages-adulte.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "34fc9d070edb4bc3",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 145,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ages-adulte-1024.webp",
+      "grok/ages-adulte-1168.webp",
+      "grok/ages-adulte-1600.webp"
+    ],
+    "poids": {
+      "grok/ages-adulte-1024.webp": 126582,
+      "grok/ages-adulte-1168.webp": 157896,
+      "grok/ages-adulte-1600.webp": 224692
+    },
+    "media": "c.media({ nom: 'grok/ages-adulte', alt: \"\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/ages-enceinte": {
+    "nom": "grok/ages-enceinte",
+    "source": "recu/grok/ages-enceinte.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 3,
+    "empreinte": "b32a21e1e46c8365",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "43% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1651
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ages-enceinte-1024.webp",
+      "grok/ages-enceinte-1168.webp",
+      "grok/ages-enceinte-1600.webp"
+    ],
+    "poids": {
+      "grok/ages-enceinte-1024.webp": 87708,
+      "grok/ages-enceinte-1168.webp": 106154,
+      "grok/ages-enceinte-1600.webp": 154924
+    },
+    "media": "c.media({ nom: 'grok/ages-enceinte', alt: \"\", cadrage: '43% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/ages-senior": {
+    "nom": "grok/ages-senior",
+    "source": "recu/grok/ages-senior.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "410829be611f53b2",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 264,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ages-senior-1024.webp",
+      "grok/ages-senior-1168.webp",
+      "grok/ages-senior-1600.webp"
+    ],
+    "poids": {
+      "grok/ages-senior-1024.webp": 141968,
+      "grok/ages-senior-1168.webp": 168984,
+      "grok/ages-senior-1600.webp": 238182
+    },
+    "media": "c.media({ nom: 'grok/ages-senior', alt: \"\", cadrage: '40% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/soin-parentalite": {
+    "nom": "grok/soin-parentalite",
+    "source": "recu/grok/soin-parentalite.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f355e39163faef66",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "44% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/soin-parentalite-1168.webp"
+    ],
+    "poids": {
+      "grok/soin-parentalite-1168.webp": 94208
+    },
+    "media": "c.media({ nom: 'grok/soin-parentalite', alt: \"\", cadrage: '44% 47%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/soin-cellrelease": {
+    "nom": "grok/soin-cellrelease",
+    "source": "recu/grok/soin-cellrelease.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0f14f271cfb6238d",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "44% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/soin-cellrelease-1168.webp"
+    ],
+    "poids": {
+      "grok/soin-cellrelease-1168.webp": 42102
+    },
+    "media": "c.media({ nom: 'grok/soin-cellrelease', alt: \"\", cadrage: '44% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/soin-lahochi": {
+    "nom": "grok/soin-lahochi",
+    "source": "recu/grok/soin-lahochi.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "cf2984b5698e878e",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 13,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/soin-lahochi-1168.webp"
+    ],
+    "poids": {
+      "grok/soin-lahochi-1168.webp": 65464
+    },
+    "media": "c.media({ nom: 'grok/soin-lahochi', alt: \"\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/soin-cranio": {
+    "nom": "grok/soin-cranio",
+    "source": "recu/grok/soin-cranio.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "802c989c8939560e",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "59% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 13,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/soin-cranio-1168.webp"
+    ],
+    "poids": {
+      "grok/soin-cranio-1168.webp": 54584
+    },
+    "media": "c.media({ nom: 'grok/soin-cranio', alt: \"\", cadrage: '59% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/kinesio-ouverture": {
+    "nom": "grok/kinesio-ouverture",
+    "source": "recu/grok/kinesio-ouverture.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1928c6e0285d87f9",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/kinesio-ouverture-1024.webp",
+      "grok/kinesio-ouverture-1168.webp",
+      "grok/kinesio-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/kinesio-ouverture-1024.webp": 76826,
+      "grok/kinesio-ouverture-1168.webp": 92952,
+      "grok/kinesio-ouverture-1600.webp": 139960
+    },
+    "media": "c.media({ nom: 'grok/kinesio-ouverture', alt: \"\", cadrage: '53% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/raconte-objets": {
+    "nom": "grok/raconte-objets",
+    "source": "recu/grok/raconte-objets.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "204e467fcfb551d2",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 98.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 36,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/raconte-objets-1168.webp"
+    ],
+    "poids": {
+      "grok/raconte-objets-1168.webp": 57882
+    },
+    "media": "c.media({ nom: 'grok/raconte-objets', alt: \"\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/raconte-naissance": {
+    "nom": "grok/raconte-naissance",
+    "source": "recu/grok/raconte-naissance.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "6fcab7a0d51175df",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/raconte-naissance-1024.webp",
+      "grok/raconte-naissance-1168.webp",
+      "grok/raconte-naissance-1600.webp"
+    ],
+    "poids": {
+      "grok/raconte-naissance-1024.webp": 168644,
+      "grok/raconte-naissance-1168.webp": 203202,
+      "grok/raconte-naissance-1600.webp": 281828
+    },
+    "media": "c.media({ nom: 'grok/raconte-naissance', alt: \"\", cadrage: '50% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/parentalite-ouverture": {
+    "nom": "grok/parentalite-ouverture",
+    "source": "recu/grok/parentalite-ouverture.jpg",
+    "role": "section-fond",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1032ff6c37fab415",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 68%"
+    },
+    "cadrage": "63% 46%",
+    "sujet": {
+      "x": 21.9,
+      "y": 0,
+      "l": 78.1,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/parentalite-ouverture-640.webp",
+      "grok/parentalite-ouverture-1280.webp",
+      "grok/parentalite-ouverture-1920.webp",
+      "grok/parentalite-ouverture-2560.webp",
+      "grok/parentalite-ouverture-mobile-640.webp",
+      "grok/parentalite-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/parentalite-ouverture-640.webp": 19076,
+      "grok/parentalite-ouverture-1280.webp": 53562,
+      "grok/parentalite-ouverture-1920.webp": 88276,
+      "grok/parentalite-ouverture-2560.webp": 125136,
+      "grok/parentalite-ouverture-mobile-640.webp": 65420,
+      "grok/parentalite-ouverture-mobile-1080.webp": 132258
+    },
+    "media": "c.media({ nom: 'grok/parentalite-ouverture', alt: \"\", cadrage: '63% 46%', cadrageMobile: '50% 68%', sizes: '100vw' })"
+  },
+  "grok/parentalite-calme": {
+    "nom": "grok/parentalite-calme",
+    "source": "recu/grok/parentalite-calme.jpg",
+    "role": "galerie",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c75893ae433ec0e0",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 66,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/parentalite-calme-1024.webp",
+      "grok/parentalite-calme-1168.webp",
+      "grok/parentalite-calme-1600.webp"
+    ],
+    "poids": {
+      "grok/parentalite-calme-1024.webp": 100706,
+      "grok/parentalite-calme-1168.webp": 120216,
+      "grok/parentalite-calme-1600.webp": 176694
+    },
+    "media": "c.media({ nom: 'grok/parentalite-calme', alt: \"\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "section-fond",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4f6937f61ed769f2",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "54% 51%"
+    },
+    "cadrage": "51% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 77.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-1920.webp",
+      "grok/404-2560.webp",
+      "grok/404-mobile-640.webp",
+      "grok/404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 18878,
+      "grok/404-1280.webp": 54008,
+      "grok/404-1920.webp": 90766,
+      "grok/404-2560.webp": 125900,
+      "grok/404-mobile-640.webp": 50856,
+      "grok/404-mobile-1080.webp": 103548
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"\", cadrage: '51% 46%', cadrageMobile: '54% 51%', sizes: '100vw' })"
+  }
+}

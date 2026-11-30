@@ -1,0 +1,180 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "portrait-800.webp",
+      "poids": 57671,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 577,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 227,
+          "l": 480,
+          "h": 208
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "kinesiologie",
+      "langue": "fr",
+      "fichier": "assets/partage/kinesiologie-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/kinesio-ouverture-1600.webp",
+      "poids": 71291,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "parentalite",
+      "langue": "fr",
+      "fichier": "assets/partage/parentalite-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/parentalite-ouverture-1280.webp",
+      "poids": 72369,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "raconte-moi-mon-histoire",
+      "langue": "fr",
+      "fichier": "assets/partage/raconte-moi-mon-histoire-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/raconte-objets-1168.webp",
+      "poids": 68565,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 621
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "rendez-vous",
+      "langue": "fr",
+      "fichier": "assets/partage/rendez-vous-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-seance-1280.webp",
+      "poids": 60905,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

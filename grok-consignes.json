@@ -1,0 +1,350 @@
+{
+  "client": "Ludivine Martins",
+  "activite": "bien-être",
+  "direction": "Le fil rouge",
+  "date": "2026-11-30T15:35:25.412Z",
+  "images": [
+    {
+      "nom": "accueil-seance",
+      "fichier": "accueil-seance.jpg",
+      "page": "accueil",
+      "emplacement": "Une séance, image qui s’ouvre en plein écran (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A calm, bright treatment room in an old city-centre apartment: a padded treatment table covered with a folded washed-linen sheet and a small round cushion, a soft wool blanket folded at its foot, light oak floorboards, a tall window with a sheer linen curtain, a green plant in a terracotta pot, a soft blush-pink wall, peaceful and empty, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-seance",
+      "fichier": "accueil-seance-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Une séance, image qui s’ouvre en plein écran (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A calm, bright treatment room in an old city-centre apartment: a padded treatment table covered with a folded washed-linen sheet and a small round cushion, a soft wool blanket folded at its foot, light oak floorboards, a tall window with a sheer linen curtain, a green plant in a terracotta pot, a soft blush-pink wall, peaceful and empty, nobody in the room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "consulter-adulte",
+      "fichier": "consulter-adulte.jpg",
+      "page": "accueil",
+      "emplacement": "Pourquoi consulter, carte 1 (stress, émotions)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Seen from behind, an adult sitting on a deep sofa by a tall window, wrapped in a soft blush-pink wool blanket, only the blanket, one shoulder and softly blurred hair visible, the face not visible at all, a cup of tea steaming on a low wooden table, grey rooftops softly blurred outside. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "consulter-enfant",
+      "fichier": "consulter-enfant.jpg",
+      "page": "accueil",
+      "emplacement": "Pourquoi consulter, carte 2 (l’enfant)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "enfants"
+      ],
+      "consigne": "A small child’s bedroom at dusk: a little bed with a soft cotton duvet, a worn plush rabbit lying on the pillow, a warm night-light glowing on the bedside table, soft shadows, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Only a child's hands drawing at a table, no face, no body. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "consulter-poids",
+      "fichier": "consulter-poids.jpg",
+      "page": "accueil",
+      "emplacement": "Pourquoi consulter, carte 3 (un poids qui n’est pas le vôtre)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "An old brown leather suitcase set down on light oak floorboards near a window, its handle worn, a soft beam of morning light falling across it, a sheer linen curtain, a feeling of finally putting something heavy down, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "pilier-kinesio",
+      "fichier": "pilier-kinesio.jpg",
+      "page": "accueil",
+      "emplacement": "Deux approches, kinésiologie",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A soft knitted cardigan and a pair of comfortable grey cotton socks resting on a wooden chair beside a padded treatment table with a washed-linen sheet, a ceramic bowl and a sprig of eucalyptus on a shelf, soft window light, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "pilier-raconte",
+      "fichier": "pilier-raconte.jpg",
+      "page": "accueil",
+      "emplacement": "Deux approches, Raconte-moi mon histoire",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Seen from above, a round cream cotton rug on a light wooden floor, with a small circle of soft plush animals (a rabbit, a bear, a fox) and simple unpainted wooden peg figures of different sizes arranged like a family, a red cotton thread loosely laid between them, a few smooth pebbles and a small wooden heart, soft daylight, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ages-bebe",
+      "fichier": "ages-bebe.jpg",
+      "page": "accueil",
+      "emplacement": "De 0 à 99 ans, tout-petits",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Tiny bare baby feet peeking out from a soft knitted cream blanket, only the feet and the blanket visible, no hands, warm window light, very soft and tender. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ages-enfant",
+      "fichier": "ages-enfant.jpg",
+      "page": "accueil",
+      "emplacement": "De 0 à 99 ans, enfants",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "enfants"
+      ],
+      "consigne": "A pair of small yellow rain boots and a little backpack standing by a front door, a child’s raincoat hanging on a low hook, soft morning light, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Only a child's hands drawing at a table, no face, no body. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ages-ado",
+      "fichier": "ages-ado.jpg",
+      "page": "accueil",
+      "emplacement": "De 0 à 99 ans, adolescents",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A teenager’s desk by a window: closed headphones, a mug, a hoodie on the chair, a school bag on the floor, soft afternoon light, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ages-adulte",
+      "fichier": "ages-adulte.jpg",
+      "page": "accueil",
+      "emplacement": "De 0 à 99 ans, adultes",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A work bag set down on a wooden chair, a wool coat on the backrest, a mug of tea on a small table by a window at the end of the day, warm evening light, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ages-enceinte",
+      "fichier": "ages-enceinte.jpg",
+      "page": "accueil",
+      "emplacement": "De 0 à 99 ans, femmes enceintes",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "In profile against a bright window, the silhouette of a pregnant belly under a soft linen dress, framed from the shoulders down to the hips, face out of the frame, arms relaxed along the body and hands out of the frame, soft backlight. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ages-senior",
+      "fichier": "ages-senior.jpg",
+      "page": "accueil",
+      "emplacement": "De 0 à 99 ans, seniors",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A pair of reading glasses resting on the edge of a knitting basket full of blush-pink wool balls, beside a wooden armchair with a cushion, soft window light, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "soin-parentalite",
+      "fichier": "soin-parentalite.jpg",
+      "page": "accueil",
+      "emplacement": "Soins complémentaires, accompagnement parental",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "enfants"
+      ],
+      "consigne": "In a family entryway, a pair of adult boots and a pair of small child’s boots standing side by side on a doormat, a small coat and a large coat hanging together on wooden hooks, warm morning light, nobody in the frame. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Only a child's hands drawing at a table, no face, no body. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "soin-cellrelease",
+      "fichier": "soin-cellrelease.jpg",
+      "page": "accueil",
+      "emplacement": "Soins complémentaires, CellRelease",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Bare feet of an adult lying on a padded treatment table under a soft linen sheet, seen from the end of the table, only the feet and the sheet visible, no hands, soft window light, calm. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "soin-lahochi",
+      "fichier": "soin-lahochi.jpg",
+      "page": "accueil",
+      "emplacement": "Soins complémentaires, LaHoChi",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Warm afternoon sunlight falling through a sheer linen curtain onto a padded treatment table with a soft folded blanket, a gentle golden glow, fine dust floating in the light, nobody in the room. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "soin-cranio",
+      "fichier": "soin-cranio.jpg",
+      "page": "accueil",
+      "emplacement": "Soins complémentaires, réflexologie crânio-sacrée",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A small round cushion and a rolled linen towel at the head end of a padded treatment table, a wooden stool behind it, soft diffused light, linen-white and blush tones, nobody in the room. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "kinesio-ouverture",
+      "fichier": "kinesio-ouverture.jpg",
+      "page": "kinesiologie",
+      "emplacement": "Ouverture de la page (moitié droite de l’écran)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A treatment room in soft morning light seen from the doorway: a padded table with a washed-linen sheet, a red cotton thread loosely coiled on the sheet, a tall window, light oak floor, a blush-pink wall, a plant in a terracotta pot, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "raconte-objets",
+      "fichier": "raconte-objets.jpg",
+      "page": "raconte-moi-mon-histoire",
+      "emplacement": "Les supports : peluches et objets symboliques",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close-up at floor level: a soft plush bear and a small unpainted wooden peg figure facing each other on a cream cotton rug, a red cotton thread running between them, shallow depth of field, warm daylight, nobody in the frame. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "raconte-naissance",
+      "fichier": "raconte-naissance.jpg",
+      "page": "raconte-moi-mon-histoire",
+      "emplacement": "Futurs parents et tout-petits",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A tiny folded newborn cardigan and a small knitted hat resting on a washed-linen sheet, beside a soft plush rabbit, morning light, no hands, nobody in the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "parentalite-ouverture",
+      "fichier": "parentalite-ouverture.jpg",
+      "page": "parentalite",
+      "emplacement": "Ouverture plein cadre, titre à gauche (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "enfants"
+      ],
+      "consigne": "A bright family kitchen in the morning: a wooden table with two mugs of tea, a sheet of drawing paper with a few crayons scattered (only colourful shapes, no letters), a small child’s chair pulled up to the table, a tall window with soft light, lived-in and calm, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Only a child's hands drawing at a table, no face, no body. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "parentalite-ouverture",
+      "fichier": "parentalite-ouverture-mobile.jpg",
+      "page": "parentalite",
+      "emplacement": "Ouverture plein cadre, titre à gauche (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "enfants"
+      ],
+      "consigne": "A bright family kitchen in the morning: a wooden table with two mugs of tea, a sheet of drawing paper with a few crayons scattered (only colourful shapes, no letters), a small child’s chair pulled up to the table, a tall window with soft light, lived-in and calm, nobody in the room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Only a child's hands drawing at a table, no face, no body. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "parentalite-calme",
+      "fichier": "parentalite-calme.jpg",
+      "page": "parentalite",
+      "emplacement": "Ce que l’accompagnement apporte",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite",
+        "enfants"
+      ],
+      "consigne": "A parent’s armchair and a child’s small wooden stool side by side near a window in the evening, a closed picture book on the stool, a soft blanket on the armchair, warm lamp light, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. Only a child's hands drawing at a table, no face, no body. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "404",
+      "fichier": "404.jpg",
+      "page": "404",
+      "emplacement": "Ouverture de la page introuvable (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A loose ball of red wool thread that has rolled across light oak floorboards, the thread unwinding in a long soft curve toward the edge of the frame, soft daylight, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "404",
+      "fichier": "404-mobile.jpg",
+      "page": "404",
+      "emplacement": "Ouverture de la page introuvable (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A loose ball of red wool thread that has rolled across light oak floorboards, the thread unwinding in a long soft curve toward the edge of the frame, soft daylight, nobody in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, tender, warm and reassuring mood, palette of soft blush pink, warm linen white, light oak wood, with small touches of deep garnet red and plum, soft diffused morning daylight from a tall window, tactile washed linen, light oak wood, soft wool and cotton, matte ceramic, set in a bright apartment of an old half-timbered town of northern France on a quiet late-autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

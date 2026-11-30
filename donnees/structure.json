@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Ludivine Martins, kinésiologue",
+  "url": "https://ludivine-martins-maquette.vercel.app/",
+  "telephone": "+33625627825",
+  "email": "contact@ludivine-martins.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6 rue de la Seille",
+    "postalCode": "76000",
+    "addressLocality": "Rouen",
+    "addressCountry": "FR"
+  },
+  "priceRange": "70 € à 90 €",
+  "paymentAccepted": "Espèces, chèque, carte bancaire, Wero",
+  "description": "Kinésiologie, Raconte-moi mon histoire, accompagnement parental, CellRelease, LaHoChi et réflexologie crânio-sacrée, pour les enfants, les adolescents et les adultes, au centre de Rouen."
+}

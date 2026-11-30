@@ -1,0 +1,9 @@
+[
+  { "cle": "kinesio-adulte", "nom": "Kinésiologie, adulte", "duree": "1 h à 1 h 15", "prix": 75, "page": "kinesiologie" },
+  { "cle": "kinesio-enfant", "nom": "Kinésiologie, enfant", "duree": "45 min à 1 h", "prix": 70, "page": "kinesiologie" },
+  { "cle": "raconte", "nom": "Raconte-moi mon histoire", "duree": "1 h", "prix": 70, "page": "raconte-moi-mon-histoire" },
+  { "cle": "parentalite", "nom": "Accompagnement parental", "duree": "1 h à 1 h 15", "prix": 75, "page": "parentalite" },
+  { "cle": "cellrelease", "nom": "CellRelease®", "duree": "1 h à 1 h 15", "prix": 90 },
+  { "cle": "lahochi", "nom": "LaHoChi", "duree": "1 h à 1 h 30", "prix": 80 },
+  { "cle": "cranio", "nom": "Réflexologie crânio-sacrée", "duree": "enfant 1 h, adulte 1 h 30", "prix": 70 }
+]

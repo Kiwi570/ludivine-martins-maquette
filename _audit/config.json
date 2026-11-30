@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.ludivine-martins.fr",
+  "pagesTypes": ["/", "/kinesiologie", "/raconte-moi-mon-histoire", "/accompagnement-parental", "/rendez-vous"],
+  "effets": ["noeud", "fil-seance", "fil-tendu", "figurines"],
+  "grille": { "dispenses": {} }
+}

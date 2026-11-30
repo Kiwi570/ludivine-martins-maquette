@@ -1,0 +1,483 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Prendre rendez-vous",
+    "actionCourte": "Rendez-vous",
+    "appeler": "Appeler",
+    "sommaire": "Le site",
+    "confort": "Suivre Ludivine",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires simulés, aucune donnée n’est envoyée.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Kinésiologue à Rouen",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "syndicat": "Membre du Syndicat National des Kinésiologues",
+    "resalib": "Réserver sur Resalib",
+    "resalibLabel": "Réserver sur Resalib (nouvel onglet)",
+    "nouvelOnglet": "nouvel onglet",
+    "copier": "Adresse e-mail à copier",
+    "avertissement": "La kinésiologie et les soins proposés sont des méthodes complémentaires de bien-être : ils ne remplacent jamais un avis, un diagnostic ou un traitement médical.",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "logoLabel": "Ludivine Martins, accueil"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Ludivine Martins, kinésiologue à Rouen : enfants, ados, adultes",
+      "description": "Kinésiologie et Raconte-moi mon histoire au centre de Rouen : libérer les blocages, dénouer l’histoire, retrouver sa place. Séances dès la naissance.",
+      "nav": "Accueil",
+      "partageAlt": "Ludivine Martins, kinésiologue à Rouen, et son accroche",
+      "accroche": "Libérer les blocages, dénouer l’histoire, retrouver sa place."
+    },
+    "kinesiologie": {
+      "titre": "Kinésiologie à Rouen : Ludivine Martins",
+      "description": "Le test musculaire pour repérer l’origine d’un stress ou d’un blocage. Séance adulte 75 €, enfant 70 €, au centre de Rouen.",
+      "nav": "Kinésiologie",
+      "partageAlt": "La kinésiologie avec Ludivine Martins à Rouen",
+      "accroche": "La kinésiologie, un dialogue avec le corps."
+    },
+    "raconte-moi-mon-histoire": {
+      "titre": "Raconte-moi mon histoire à Rouen : Ludivine Martins",
+      "description": "Peluches et objets symboliques pour mettre des mots sur le début de la vie. Dès la naissance, séance d’une heure, 70 €.",
+      "nav": "Raconte-moi mon histoire",
+      "partageAlt": "Raconte-moi mon histoire avec Ludivine Martins",
+      "accroche": "Mettre des mots sur le tout début de la vie."
+    },
+    "parentalite": {
+      "titre": "Accompagnement parental à Rouen : Ludivine Martins",
+      "description": "Un espace pour souffler et se retrouver : sommeil, crises, opposition, fratrie. Séances individuelles, 75 €.",
+      "nav": "Parentalité",
+      "partageAlt": "L’accompagnement parental de Ludivine Martins",
+      "accroche": "Un espace pour souffler et se retrouver."
+    },
+    "rendez-vous": {
+      "titre": "Prendre rendez-vous : Ludivine Martins, kinésiologue à Rouen",
+      "description": "En ligne sur Resalib, par téléphone ou par message. Tarifs, paiement, annulation et accès au cabinet, 6 rue de la Seille à Rouen.",
+      "nav": "Rendez-vous",
+      "partageAlt": "Prendre rendez-vous avec Ludivine Martins",
+      "accroche": "Prendre rendez-vous, au centre de Rouen."
+    },
+    "404": {
+      "titre": "Page introuvable : Ludivine Martins",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Kinésiologue à Rouen · enfants, ados, adultes",
+      "titre1": "Libérer les blocages,",
+      "titre2a": "dénouer",
+      "titre2b": "l’histoire,",
+      "titre3": "retrouver sa place.",
+      "texte": "J’accompagne les tout-petits, les enfants, les adolescents et les adultes pour identifier et libérer les blocages physiques et émotionnels, en décodant le langage du corps.",
+      "action": "Prendre rendez-vous",
+      "action2": "Découvrir la kinésiologie",
+      "info": "Séance dès 70 € · 91 avis, 5/5 sur Resalib",
+      "alt": "Ludivine Martins, kinésiologue, souriante"
+    },
+    "consulter": {
+      "surtitre": "Pourquoi consulter ?",
+      "titre": "Quand quelque chose pèse, et qu’on ne sait pas bien quoi.",
+      "c1titre": "Le stress déborde",
+      "c1texte": "Stress, anxiété, émotions envahissantes, un deuil ou une séparation : on se sent dépassé et on tourne en rond.",
+      "c1alt": "Une personne de dos, enveloppée dans une couverture près d’une fenêtre",
+      "c2titre": "Votre enfant ne va pas bien",
+      "c2texte": "Sommeil agité, colères, pleurs, pipi au lit : son corps exprime ce qu’il ne sait pas encore dire.",
+      "c2alt": "Une chambre d’enfant au crépuscule, un lapin en peluche sur l’oreiller",
+      "c3titre": "Un poids qui n’est pas le vôtre",
+      "c3texte": "L’impression de porter une histoire, une loyauté ou une émotion qui vient de plus loin que vous.",
+      "c3alt": "Une vieille valise en cuir posée sur le parquet, dans la lumière du matin"
+    },
+    "approches": {
+      "surtitre": "Deux approches",
+      "titre1": "Deux façons de",
+      "titre2": "tirer le fil.",
+      "kTitre": "Kinésiologie",
+      "kTexte": "Un dialogue avec le corps par le test musculaire, pour repérer l’origine d’un stress ou d’un blocage et libérer les déséquilibres émotionnels et énergétiques.",
+      "kMeta": "Adulte 75 € · enfant 70 €",
+      "kLien": "La kinésiologie",
+      "kAlt": "Un gilet en laine et des chaussettes posés près d’une table de soin",
+      "rTitre": "Raconte-moi mon histoire",
+      "rTexte": "Une approche ludique : avec des peluches et des objets symboliques, on retrace le récit de vie, depuis les neuf mois avant la conception.",
+      "rMeta": "1 h · 70 € · dès la naissance",
+      "rLien": "Raconte-moi mon histoire",
+      "rAlt": "Peluches et figurines en bois disposées en cercle sur un tapis, reliées par un fil rouge"
+    },
+    "seance": {
+      "motG": "Une séance,",
+      "motD": "en douceur.",
+      "legende": "Venez en tenue confortable : chaque séance est personnalisée.",
+      "alt": "Une salle de soin claire, table recouverte de lin, lumière du matin",
+      "surtitre": "Comment ça se passe",
+      "titre": "Trois temps, à votre rythme.",
+      "e1titre": "L’échange",
+      "e1texte": "Vous me dites ce qui vous amène, avec vos mots, sans pression ni jugement.",
+      "e2titre": "Le test musculaire",
+      "e2texte": "Un test musculaire de précision permet de remonter à l’origine du blocage, au-delà du mental.",
+      "e3titre": "Le rééquilibrage",
+      "e3texte": "Je choisis la correction la plus adaptée à vous, ce jour-là : chaque séance est personnalisée.",
+      "note": "Je ne travaille pas sur le symptôme, mais sur la cause profonde de vos déséquilibres."
+    },
+    "ages": {
+      "surtitre": "Pour qui ?",
+      "titre": "De 0 à 99 ans.",
+      "texte": "La kinésiologie s’adresse à tous, à chaque étape de la vie.",
+      "region": "Les âges de la vie, à faire glisser",
+      "glisser": "Faites glisser",
+      "a1": "Tout-petits",
+      "a1t": "Avant 5 ans, on travaille avec Raconte-moi mon histoire, en présence d’un parent.",
+      "a1alt": "Des pieds de bébé qui dépassent d’une couverture tricotée",
+      "a2": "Enfants",
+      "a2t": "Sommeil, colères, peur de l’école, concentration.",
+      "a2alt": "Des bottes de pluie jaunes et un petit sac à dos près d’une porte",
+      "a3": "Adolescents",
+      "a3t": "Confiance en soi, examens, relations.",
+      "a3alt": "Un bureau d’adolescent près d’une fenêtre, casque et sweat sur la chaise",
+      "a4": "Adultes",
+      "a4t": "Stress, deuil, séparation, transition professionnelle.",
+      "a4alt": "Un sac de travail posé sur une chaise, une tasse de thé, lumière du soir",
+      "a5": "Femmes enceintes",
+      "a5t": "Préparer la venue de l’enfant, apaiser les peurs.",
+      "a5alt": "Silhouette d’un ventre de femme enceinte devant une fenêtre lumineuse",
+      "a6": "Seniors",
+      "a6t": "Un temps pour soi, à son rythme.",
+      "a6alt": "Des lunettes posées sur un panier de pelotes de laine rose"
+    },
+    "valeurs": {
+      "titre": "Mes valeurs : douceur, écoute, non-jugement, respect, bienveillance et confiance.",
+      "m1": "Douceur",
+      "m2": "Non-jugement",
+      "m3": "Bienveillance",
+      "m4": "Écoute",
+      "m5": "Respect",
+      "m6": "Confiance",
+      "m7": "Sans pression"
+    },
+    "soins": {
+      "surtitre": "Et aussi",
+      "titre": "Des soins complémentaires.",
+      "texte": "Pour aller plus loin, ou autrement : je vous aide à choisir, il suffit d’en parler.",
+      "pTitre": "Accompagnement parental",
+      "pTexte": "Pour les parents fatigués ou démunis : comprendre les besoins derrière les comportements et trouver des solutions pour le quotidien.",
+      "pAlt": "Des bottes d’adulte et des bottes d’enfant côte à côte sur un paillasson",
+      "pLien": "L’accompagnement parental",
+      "cTitre": "CellRelease®",
+      "cTexte": "Un toucher léger sur des zones réflexes des pieds, des mains, du dos et de la tête, autour des mémoires de la naissance et des héritages familiaux.",
+      "cAlt": "Des pieds nus sous un drap de lin, sur une table de soin",
+      "lTitre": "LaHoChi",
+      "lTexte": "Un soin énergétique doux par apposition des mains, allongé et habillé, pour se détendre et relâcher les tensions.",
+      "lAlt": "Lumière dorée de l’après-midi sur une table de soin et une couverture pliée",
+      "xTitre": "Réflexologie crânio-sacrée",
+      "xTexte": "Une méthode douce, les mains posées surtout sur le crâne et le sacrum, pour apaiser le système nerveux.",
+      "xAlt": "Un coussin rond et une serviette roulée au bout d’une table de soin",
+      "demander": "En parler"
+    },
+    "qui": {
+      "surtitre": "Qui suis-je ?",
+      "titre1": "Un parcours qui part",
+      "titre2": "de la parentalité.",
+      "texte": "Dix ans en cabinet d’expertise comptable m’ont appris la rigueur. La naissance de mon premier enfant a tout changé : je me suis formée à la Parentalité Créative, j’ai fait l’instruction en famille pendant six ans, puis j’ai découvert la kinésiologie pendant ma deuxième grossesse.",
+      "alt": "Ludivine Martins en séance avec une cliente, au cabinet",
+      "region": "Le parcours de Ludivine, étape par étape"
+    },
+    "avis": {
+      "surtitre": "Ils en parlent",
+      "nombre": "avis",
+      "note": "note moyenne sur Resalib",
+      "date": "Relevé le 30 novembre 2026.",
+      "lien": "Lire les avis sur Resalib",
+      "titre": "Ce que des parents accompagnés en disent.",
+      "source": "Témoignages publiés sur le site de Ludivine"
+    },
+    "fin": {
+      "surtitre": "Le cabinet",
+      "titre1": "En plein centre",
+      "titre2": "de Rouen.",
+      "texte": "Un cabinet calme et lumineux, près de l’Hôtel de Ville. Prenez rendez-vous en ligne, ou appelez-moi pour un premier échange.",
+      "alt": "Le cabinet : table de soin, grande fenêtre en arc et parquet clair",
+      "plan": "Plan indicatif du centre de Rouen, avec l’emplacement du cabinet rue de la Seille",
+      "planNote": "Plan indicatif",
+      "acces": "Voir les infos pratiques"
+    }
+  },
+  "kinesio": {
+    "ouv": {
+      "surtitre": "Kinésiologie à Rouen",
+      "titre1": "La kinésiologie,",
+      "titre2a": "un",
+      "titre2b": "dialogue",
+      "titre3": "avec le corps.",
+      "texte": "Une méthode complémentaire de gestion du stress et de bien-être : le test musculaire repère les déséquilibres, puis la séance vise à activer vos propres capacités d’auto-régulation.",
+      "info": "Adulte 75 € · enfant 70 €",
+      "alt": "Une salle de soin au matin, un fil rouge enroulé sur le drap de lin"
+    },
+    "cause": {
+      "surtitre": "Le principe",
+      "titre": "Chercher la cause, pas seulement le symptôme.",
+      "texte": "Le test musculaire sert à repérer des déséquilibres émotionnels, physiques, psychologiques ou énergétiques, conscients ou non. On s’intéresse à l’origine d’une difficulté plutôt qu’à ses seuls signes, pour vous aider à retrouver un équilibre durable.",
+      "citation": "Je ne travaille pas sur le symptôme, mais sur la cause profonde de vos déséquilibres.",
+      "alt": "Une main posée sur un avant-bras, sur fond bleu canard"
+    },
+    "motifs": {
+      "surtitre": "Pour quoi consulter ?",
+      "titre": "Ce qui amène au cabinet.",
+      "m1": "Émotions et mental",
+      "m1l": "Stress, anxiété, angoisses, phobies · Manque de confiance en soi · Difficultés relationnelles · Deuil, séparation, choc émotionnel · Burn-out, transition professionnelle",
+      "m2": "Corps et énergie",
+      "m2l": "Fatigue, troubles du sommeil · Douleurs récurrentes, en complément d’un suivi médical · Accompagnement de la femme : cycles, parcours de PMA, après l’accouchement",
+      "m3": "Apprendre et agir",
+      "m3l": "Concentration, mémoire, difficultés scolaires · Examen ou compétition à préparer · Prise de parole en public · Changements de vie, nouveaux objectifs"
+    },
+    "deroule": {
+      "surtitre": "Le déroulé",
+      "titre": "Une séance pas à pas.",
+      "e1": "Un premier échange",
+      "e1t": "Ce qui vous amène, ce que vous aimeriez voir changer. Venez en tenue confortable.",
+      "e2": "Le test musculaire",
+      "e2t": "Un test musculaire de précision permet d’identifier l’origine d’un blocage et de remonter au-delà du mental.",
+      "e3": "La correction",
+      "e3t": "Je choisis la correction la plus adaptée : chaque séance est unique, comme chaque personne.",
+      "e4": "Après la séance",
+      "e4t": "Une meilleure compréhension de soi, et l’envie de reprendre un rôle actif dans ses choix."
+    },
+    "qui": {
+      "surtitre": "Pour qui ?",
+      "titre": "Pour tous les âges.",
+      "texte": "Nourrissons, enfants, adolescents, adultes, femmes enceintes et seniors. Pour les moins de 5 ans, la séance se fait avec Raconte-moi mon histoire.",
+      "lien": "Raconte-moi mon histoire, dès la naissance"
+    },
+    "tarifs": {
+      "surtitre": "Durée et tarifs",
+      "titre": "Deux formats de séance.",
+      "adulte": "Séance adulte",
+      "adulteDuree": "1 h à 1 h 15",
+      "enfant": "Séance enfant",
+      "enfantDuree": "45 min à 1 h",
+      "mutuelle": "La kinésiologie n’est pas remboursée par l’Assurance maladie. Certaines mutuelles en prennent une partie en charge : renseignez-vous auprès de la vôtre."
+    },
+    "important": {
+      "titre": "Important à savoir",
+      "t1": "La kinésiologie est une méthode complémentaire : elle ne remplace jamais un avis, un diagnostic ou un traitement médical.",
+      "t2": "Je ne suis pas professionnelle de santé et ne pose aucun diagnostic. Si besoin, je travaille en lien avec d’autres professionnels."
+    },
+    "fin": {
+      "titre": "On en parle ?",
+      "texte": "Un premier échange permet de voir ensemble si la kinésiologie est la bonne approche pour vous ou votre enfant."
+    }
+  },
+  "raconte": {
+    "ouv": {
+      "surtitre": "Raconte-moi mon histoire",
+      "titre1": "Mettre des",
+      "titre2": "mots",
+      "titre3": "sur le tout début de la vie.",
+      "texte": "Une approche ludique et concrète, créée par Audrey Mée : avec des peluches et des objets symboliques, on rend visible l’histoire de la naissance et de la famille, pour redonner à chacun sa juste place.",
+      "info": "Séance d’1 h · 70 € · dès la naissance",
+      "tapis": "Des figurines en bois qui se rangent en famille sur un tapis",
+      "aide": "Faites défiler : chacun trouve sa place."
+    },
+    "principe": {
+      "surtitre": "Le principe",
+      "citation": "Dès la conception, un bébé est une véritable éponge.",
+      "texte": "Dès la conception, le bébé baigne dans la bulle émotionnelle de ses parents. Il capte aussi les non-dits et les héritages transmis par les générations précédentes. Rendre cette histoire visible permet de libérer des émotions enfouies.",
+      "texte2": "Sommeil, colères, anxiété, peurs, chocs émotionnels, blocages qui se répètent : on cherche ensemble ce que l’histoire raconte."
+    },
+    "supports": {
+      "surtitre": "Les supports",
+      "titre": "Des peluches, des objets, et l’histoire devient visible.",
+      "texte": "Chaque peluche, chaque objet représente une personne de la famille ou une étape de la naissance. En les posant, on voit les liens et les événements, concrètement : un moment de douceur et de vérité.",
+      "texte2": "Plusieurs séances peuvent être nécessaires, pour respecter le rythme de chacun.",
+      "alt": "Un ours en peluche et une figurine en bois face à face, reliés par un fil rouge"
+    },
+    "pour": {
+      "surtitre": "Pour qui ?",
+      "titre": "À chaque âge, son histoire.",
+      "p1": "0 à 5 ans",
+      "p1t": "Traduire ce que le corps exprime : sommeil, pleurs inexpliqués, peur de la séparation. C’est l’accompagnement proposé aux moins de 5 ans.",
+      "p2": "Dès 5 ans",
+      "p2t": "Enfants et adolescents : dénouer l’anxiété, la peur de l’école ou les difficultés relationnelles.",
+      "p3": "Futurs parents",
+      "p3t": "Préparer la venue de l’enfant, apaiser les peurs liées à l’accouchement, ne pas transmettre les charges du passé.",
+      "p4": "Adultes",
+      "p4t": "Comprendre l’origine de blocages persistants et sortir des schémas qui se répètent.",
+      "alt": "Un petit gilet de naissance et un bonnet tricoté posés sur du lin, à côté d’un lapin en peluche"
+    },
+    "choix": {
+      "surtitre": "Laquelle choisir ?",
+      "titre": "Kinésiologie ou Raconte‑moi mon histoire ?",
+      "kTitre": "Kinésiologie",
+      "kTexte": "Le test musculaire, pour travailler sur le corps et le stress global.",
+      "rTitre": "Raconte-moi mon histoire",
+      "rTexte": "Les objets symboliques, pour explorer le récit familial et les mémoires de naissance.",
+      "note": "Avant 5 ans : Raconte-moi mon histoire uniquement. Dès 5 ans, les deux se complètent. Dans le doute, on choisit ensemble.",
+      "et": "et"
+    },
+    "seance": {
+      "surtitre": "La séance",
+      "titre": "Une heure, ensemble.",
+      "duree": "1 h",
+      "public": "enfant, ado ou adulte",
+      "c1": "Un seul enfant par séance.",
+      "c2": "Au moins un parent présent.",
+      "c3": "Plusieurs séances parfois, selon le rythme de chacun."
+    },
+    "fin": {
+      "titre": "Racontez-moi.",
+      "texte": "Une question sur l’approche, l’âge de votre enfant ou le nombre de séances ? Appelez-moi, ou réservez directement en ligne."
+    }
+  },
+  "parent": {
+    "ouv": {
+      "surtitre": "Accompagnement parental à Rouen",
+      "titre1": "Un espace pour",
+      "titre2": "souffler",
+      "titre3": "et se retrouver.",
+      "texte": "Devenir parent peut être bouleversant. Sans chercher la perfection, je vous offre une écoute sans jugement, pour mieux comprendre la relation avec votre enfant.",
+      "info": "Séance 1 h à 1 h 15 · 75 €",
+      "alt": "Une cuisine familiale au matin, deux tasses et des crayons sur la table"
+    },
+    "moments": {
+      "surtitre": "Les moments difficiles",
+      "titre": "Quand le quotidien devient lourd.",
+      "texte": "Pour les parents qui traversent un moment de fatigue, de vulnérabilité ou de difficulté dans la relation à leur enfant.",
+      "m1": "Le sommeil",
+      "m2": "Les crises",
+      "m3": "L’opposition",
+      "m4": "La fratrie",
+      "m5": "L’hypersensibilité"
+    },
+    "etapes": {
+      "surtitre": "Comment on avance",
+      "titre": "Trois étapes, ensemble.",
+      "e1": "État des lieux",
+      "e1t": "Nous analysons ensemble la situation qui vous pèse.",
+      "e2": "Compréhension",
+      "e2t": "J’apporte un éclairage sur les besoins cachés derrière les comportements.",
+      "e3": "Action",
+      "e3t": "Nous co-construisons des stratégies adaptées pour ramener de la fluidité à la maison."
+    },
+    "outils": {
+      "surtitre": "Mes outils",
+      "titre": "La parole, et le corps.",
+      "texte": "Chaque accompagnement mêle l’échange et une approche corporelle.",
+      "o1": "Parentalité Créative",
+      "o1t": "Formée par Catherine Dumonteil-Kremer, sa créatrice, en 2017 : des relations fondées sur le respect mutuel et la communication bienveillante.",
+      "o2": "Kinésiologie pré et post-natale",
+      "o2t": "Pour la grossesse, la naissance et les premiers mois.",
+      "o3": "Réflexes archaïques",
+      "o3t": "Un travail corporel autour des premiers réflexes du bébé.",
+      "o4": "Raconte-moi mon histoire",
+      "o4t": "Pour explorer le vécu et l’histoire familiale.",
+      "alt": "Un fauteuil de parent et un petit tabouret d’enfant côte à côte, le soir"
+    },
+    "cadre": {
+      "titre": "Le cadre",
+      "t1": "Des séances individuelles, sans votre enfant, sauf s’il s’agit d’un bébé.",
+      "t2": "Je ne fais pas de thérapie de l’enfant : je vous donne des outils, et je vous oriente vers d’autres professionnels si besoin."
+    },
+    "avis": {
+      "surtitre": "Témoignages",
+      "titre": "Ils sont venus souffler un peu."
+    },
+    "fin": {
+      "titre": "Et si vous preniez ce temps ?",
+      "texte": "Une séance d’1 h à 1 h 15, à 75 €, au cabinet du centre de Rouen."
+    }
+  },
+  "rdv": {
+    "ouv": {
+      "surtitre": "Rendez-vous",
+      "titre1": "Prendre",
+      "titre2": "rendez-vous.",
+      "texte": "En ligne, par téléphone ou par message : choisissez ce qui vous va. Un premier échange permet de trouver l’approche qui vous convient.",
+      "info": "Séances de 70 € à 90 €",
+      "telLabel": "Appeler Ludivine au",
+      "alt": "Le cabinet de Ludivine Martins, rue de la Seille à Rouen"
+    },
+    "facons": {
+      "titre": "Trois façons de réserver",
+      "f1": "En ligne",
+      "f1t": "Choisissez votre séance et votre créneau sur Resalib, à toute heure.",
+      "f2": "Par téléphone",
+      "f2t": "Pour une question, ou si vous hésitez entre deux approches.",
+      "f3": "Par message",
+      "f3t": "Laissez quelques mots, Ludivine vous recontacte.",
+      "f3lien": "Écrire un message"
+    },
+    "form": {
+      "surtitre": "Par message",
+      "titre": "Trois questions, et c’est envoyé.",
+      "etape": "Étape",
+      "sur": "sur",
+      "deroule": "1. Pour qui · 2. Quelle approche · 3. Vos coordonnées",
+      "q1": "Pour qui est la séance ?",
+      "q1a": "Pour moi",
+      "q1b": "Pour mon enfant",
+      "q1c": "Pour mon bébé",
+      "q1d": "Je suis enceinte",
+      "q1e": "En tant que parent",
+      "q2": "Quelle approche vous intéresse ?",
+      "q2a": "Je ne sais pas encore",
+      "q3": "Vos coordonnées",
+      "nom": "Prénom et nom",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "message": "Votre message (facultatif)",
+      "suivant": "Suivant",
+      "precedent": "Retour",
+      "envoyer": "Envoyer ma demande",
+      "recap": "Votre demande",
+      "simule": "Maquette : ce formulaire est simulé, rien n’a été envoyé. Sur le vrai site, Ludivine vous recontacte.",
+      "donnees": "Vos coordonnées servent uniquement à vous recontacter au sujet de votre demande.",
+      "erreurChoix": "Choisissez une réponse pour continuer.",
+      "erreurNom": "Indiquez votre prénom et votre nom.",
+      "erreurTel": "Indiquez un numéro de téléphone valide, par exemple 06 12 34 56 78.",
+      "erreurEmail": "Indiquez une adresse e-mail valide, par exemple prenom@exemple.fr."
+    },
+    "tarifs": {
+      "surtitre": "Tarifs",
+      "titre": "Toutes les séances.",
+      "seance": "Séance",
+      "duree": "Durée",
+      "prix": "Tarif"
+    },
+    "infos": {
+      "surtitre": "Bon à savoir",
+      "titre": "Infos pratiques.",
+      "paiement": "Paiement",
+      "paiementT": "Espèces, chèque, carte bancaire ou Wero.",
+      "mutuelle": "Mutuelles",
+      "mutuelleT": "Non remboursé par l’Assurance maladie. Certaines mutuelles prennent en charge une partie de la kinésiologie.",
+      "annulation": "Annulation",
+      "annulationT": "Tout rendez-vous non annulé au moins 24 h à l’avance est facturé.",
+      "tenue": "Tenue",
+      "tenueT": "Venez en tenue confortable, de type jogging ou legging."
+    },
+    "acces": {
+      "surtitre": "Accès",
+      "titre": "Le cabinet.",
+      "texte": "Au centre-ville de Rouen, secteur République et Hôtel de Ville.",
+      "plan": "Plan indicatif du centre de Rouen, avec l’emplacement du cabinet rue de la Seille",
+      "alt": "La salle d’attente du cabinet"
+    }
+  },
+  "introuvable": {
+    "titre": "Ce fil-là s’est un peu emmêlé.",
+    "texte": "La page que vous cherchez n’existe pas, ou plus. Reprenons depuis le début.",
+    "retour": "Revenir à l’accueil",
+    "rdv": "Prendre rendez-vous",
+    "alt": "Une pelote de laine rouge déroulée sur un parquet clair"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "nom": "Ludivine Martins",
+  "metier": "Kinésiologue à Rouen",
+  "adresse": "https://ludivine-martins-maquette.vercel.app",
+  "siteActuel": "www.ludivine-martins.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "kinesiologie", "raconte-moi-mon-histoire", "parentalite", "rendez-vous"],
+  "actionEntete": { "page": "rendez-vous", "ancre": "reserver" },
+  "couleurs": { "fond": "#F6E9E4", "texte": "#2B1A26", "voile": "#351B2E", "theme": "#F6E9E4", "ouverture": "#351B2E", "menu": "#F6E9E4" },
+  "formeVoile": "vague",
+  "contact": {
+    "telephone": "06 25 62 78 25", "telephoneLien": "+33625627825", "email": "contact@ludivine-martins.fr",
+    "adresse": "6 rue de la Seille, 76000 Rouen", "quartier": "Centre-ville, secteur Hôtel de Ville",
+    "resalib": "https://www.resalib.fr/praticien/77470-ludivine-martins-kinesiologue-rouen",
+    "instagram": "https://www.instagram.com/ludivine_martins_kinesiologue/",
+    "facebook": "https://www.facebook.com/ludivinemartinsetreetdevenirparent",
+    "linkedin": "https://www.linkedin.com/in/ludivine-martins-b%C3%A9nard-6aa3b24b/"
+  },
+  "polices": ["/assets/fonts/fraunces-600.woff2", "/assets/fonts/figtree-400.woff2"],
+  "imagePartage": "portrait-1280.webp",
+  "curseur": true
+}
