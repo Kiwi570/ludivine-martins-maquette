@@ -2,8 +2,8 @@
    les mesures et la bibliothèque d'effets ; ici seulement ce qui est propre au client, chaque effet marqué data-effet :
    noeud (fil qui se dénoue sous « retrouver sa place »), fil-seance (les trois temps reliés), fil-tendu (Kinésiologie),
    figurines (Raconte-moi mon histoire), rangee (les âges), numero (Rendez-vous). */
-import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=1';
-import { init as initFormulaire } from './modules/formulaire-par-etapes.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=2';
+import { init as initFormulaire } from './modules/formulaire-par-etapes.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -185,6 +185,17 @@ function preparerRangee() {
   });
 }
 
+/* ---------- Triptyque des soins : au défilement, les volets se décalent doucement (le milieu monte, les côtés s'inclinent) ---------- */
+function preparerTriptyque() {
+  const t = $('[data-effet="triptyque"]');
+  if (!t || !gsap || !ST) return;
+  $$('.volet-lien', t).forEach((a, i) => {
+    const cote = i - 1;
+    gsap.fromTo(a, { y: 0, rotation: 0 }, { y: cote === 0 ? -36 : 28, rotation: cote * 1.6, ease: 'none',
+      scrollTrigger: { trigger: '.ouv-triptyque', start: 'top top', end: 'bottom top', scrub: 0.6 } });
+  });
+}
+
 /* ---------- Formulaire de rendez-vous (module de la bibliothèque) ---------- */
 function preparerFormulaire() {
   const racine = $('[data-module="formulaire-par-etapes"]');
@@ -211,6 +222,7 @@ function entreePage(tl, a) {
   if ($('[data-effet="noeud"]')) t.call(() => jouerNoeud(0), null, a + 0.35);
   if ($('[data-effet="fil-tendu"]')) t.call(pincerFil, null, a + 0.5);
   if ($('[data-effet="figurines"]')) tomberFigurines(t, a + 0.1);
+  if ($('.volet')) t.fromTo('.volet', { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.12, ease: 'power3.out' }, a + 0.1);
   return t;
 }
 
@@ -221,6 +233,7 @@ demarrer({
     preparerFilTendu();
     preparerFigurines();
     preparerRangee();
+    preparerTriptyque();
     preparerFormulaire();
   },
   /* Intro (moins de 3 s) : le fil se dessine sous le nom, le monogramme glisse jusqu'à l'objet d'ouverture de la page,
@@ -240,6 +253,7 @@ demarrer({
     gsap.set('.ouv-titre .l', { yPercent: 0, y: 0 });
     if ($$(OUV).length) gsap.set(OUV, { y: 0, opacity: 1 });
     gsap.set('.ouv-zoom img, .tel-groupe > span', { scale: 1, yPercent: 0 });
+    if ($('.volet')) gsap.set('.volet', { y: 0, opacity: 1 });
     if (noeud.path) { noeud.a = 0; noeud.trace = 1; noeud.joue = false; dessinerNoeud(); }
     if (figurines.placer) { figurines.chute = false; figurines.placer(0, 1); }
   },

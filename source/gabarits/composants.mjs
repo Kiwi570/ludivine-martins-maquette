@@ -34,7 +34,7 @@ export function appelFinal(c, { titre, texte, id = 'rendez-vous-final' }) {
 export function tableauTarifs(c, { id = '' } = {}) {
   return html`<table class="tarifs"${id ? brut(` id="${id}"`) : ''}>
   <thead><tr><th scope="col">${c.t('rdv.tarifs.seance')}</th><th scope="col">${c.t('rdv.tarifs.duree')}</th><th scope="col" class="num">${c.t('rdv.tarifs.prix')}</th></tr></thead>
-  <tbody>${c.donnees.prestations.map((p) => html`<tr><th scope="row">${p.page ? c.lien(p.page, { texte: p.nom }) : p.nom}</th><td>${p.duree}</td><td class="num"><strong data-prix>${prix(p.prix)}</strong></td></tr>`)}</tbody>
+  <tbody>${c.donnees.prestations.map((p) => html`<tr><th scope="row">${p.page ? c.lien(p.page, { texte: p.nom, ancre: p.ancre || '' }) : p.nom}</th><td>${p.duree}</td><td class="num"><strong data-prix>${prix(p.prix)}</strong></td></tr>`)}</tbody>
 </table>`;
 }
 

@@ -72,6 +72,20 @@
       "nav": "Page introuvable",
       "partageAlt": "Page introuvable",
       "accroche": "Page introuvable"
+    },
+    "soins": {
+      "titre": "Soins complémentaires à Rouen : CellRelease, LaHoChi, réflexologie crânio-sacrée",
+      "description": "Trois soins doux par le toucher, allongé et habillé : CellRelease®, LaHoChi et réflexologie crânio-sacrée, de 70 € à 90 €, au centre de Rouen.",
+      "nav": "Soins",
+      "partageAlt": "Les soins complémentaires de Ludivine Martins",
+      "accroche": "Trois soins doux, par le toucher."
+    },
+    "parcours": {
+      "titre": "Mon parcours : Ludivine Martins, kinésiologue à Rouen",
+      "description": "De l’expertise comptable à la kinésiologie : Parentalité Créative, instruction en famille, EKTC. Le parcours et les valeurs de Ludivine Martins.",
+      "nav": "Parcours",
+      "partageAlt": "Le parcours de Ludivine Martins",
+      "accroche": "De la comptabilité à l’écoute du corps."
     }
   },
   "accueil": {
@@ -182,7 +196,8 @@
       "xTitre": "Réflexologie crânio-sacrée",
       "xTexte": "Une méthode douce, les mains posées surtout sur le crâne et le sacrum, pour apaiser le système nerveux.",
       "xAlt": "Un coussin rond et une serviette roulée au bout d’une table de soin",
-      "demander": "En parler"
+      "demander": "En parler",
+      "plus": "En savoir plus"
     },
     "qui": {
       "surtitre": "Qui suis-je ?",
@@ -190,7 +205,8 @@
       "titre2": "de la parentalité.",
       "texte": "Dix ans en cabinet d’expertise comptable m’ont appris la rigueur. La naissance de mon premier enfant a tout changé : je me suis formée à la Parentalité Créative, j’ai fait l’instruction en famille pendant six ans, puis j’ai découvert la kinésiologie pendant ma deuxième grossesse.",
       "alt": "Ludivine Martins en séance avec une cliente, au cabinet",
-      "region": "Le parcours de Ludivine, étape par étape"
+      "region": "Le parcours de Ludivine, étape par étape",
+      "lien": "Mon parcours en détail"
     },
     "avis": {
       "surtitre": "Ils en parlent",
@@ -479,5 +495,130 @@
     "retour": "Revenir à l’accueil",
     "rdv": "Prendre rendez-vous",
     "alt": "Une pelote de laine rouge déroulée sur un parquet clair"
+  },
+  "soins": {
+    "ouv": {
+      "surtitre": "Soins complémentaires",
+      "titre1": "Trois soins doux,",
+      "titre2": "par le",
+      "titre3": "toucher.",
+      "texte": "CellRelease®, LaHoChi et réflexologie crânio-sacrée : des approches par le toucher, allongé et habillé, en complément de la kinésiologie.",
+      "info": "De 70 € à 90 € la séance",
+      "region": "Les trois soins",
+      "voir": "Découvrir"
+    },
+    "commun": {
+      "deroule": "La séance",
+      "pour": "Pour qui",
+      "origine": "D’où ça vient",
+      "duree": "Durée",
+      "tarif": "Tarif",
+      "reserver": "Réserver ce soin"
+    },
+    "cell": {
+      "titre": "CellRelease®",
+      "accroche": "Revisiter les mémoires du début de la vie.",
+      "principe": "Un processus de libération des mémoires cellulaires : il s’intéresse à l’empreinte de la période de naissance, des neuf mois avant la conception aux neuf mois après, et aux héritages familiaux, pour défaire des schémas répétés sans le vouloir.",
+      "deroule": "Allongé ou assis, habillé et bien installé. Un toucher léger sur des zones réflexes des pieds, des mains, du dos et de la tête.",
+      "pour": "Enfants, adultes et seniors ; femmes enceintes dès le troisième mois ; toute personne qui veut sortir de schémas qui se répètent, de croyances limitantes ou de loyautés familiales.",
+      "origine": "Initié par Robert St John dans les années 1960 avec le massage métamorphique, approfondi et actualisé par Sahra Trigo en 2019.",
+      "duree": "1 h à 1 h 15"
+    },
+    "laho": {
+      "titre": "LaHoChi",
+      "accroche": "Relâcher les tensions, apaiser le système nerveux.",
+      "principe": "Une technique de soin énergétique douce et naturelle, par apposition des mains. On la rapproche parfois du Reiki, mais la façon de poser les mains et de canaliser l’énergie est différente.",
+      "deroule": "Allongé sur une table de massage, habillé. Les mains se posent tour à tour sur la tête, les épaules, le torse et le bassin. On peut ressentir de la chaleur, des picotements ou une détente profonde.",
+      "pour": "Les enfants comme les adultes, pour se détendre, relâcher les tensions et retrouver de la vitalité.",
+      "origine": "Un soin pratiqué en complément, qui ne remplace pas un traitement médical ou psychologique.",
+      "duree": "1 h à 1 h 30"
+    },
+    "cranio": {
+      "titre": "Réflexologie crânio-sacrée",
+      "accroche": "Une méthode douce pour apaiser le système nerveux.",
+      "principe": "Les mains, posées surtout sur le crâne et le sacrum, écoutent un mouvement lent et rythmique du corps, puis cherchent à rétablir l’équilibre par de légères pressions, jusqu’au dos, aux membres et aux organes.",
+      "deroule": "Allongé sur une table, tour à tour sur le dos et sur le ventre, en tenue confortable (legging ou jogging). D’abord un temps global, puis un travail plus approfondi sur une zone.",
+      "pour": "Du bébé à l’adulte, femmes enceintes comprises, pour évacuer les tensions du quotidien.",
+      "origine": "Issue des travaux du Dr William Garner Sutherland, simplifiée par Maurice Poyet, puis développée sans manipulation par le Dr Jean Marchandise, qui l’a nommée réflexologie crânio-sacrée.",
+      "duree": "enfant 1 h, adulte 1 h 30"
+    },
+    "pratique": {
+      "titre": "Bon à savoir",
+      "t1": "Ces soins se font habillé, en tenue confortable.",
+      "t2": "Paiement en espèces, par chèque, carte bancaire ou Wero ; tout rendez-vous non annulé 24 h à l’avance est facturé.",
+      "t3": "Ils ne remplacent jamais un avis, un diagnostic ou un traitement médical."
+    },
+    "fin": {
+      "titre": "Lequel choisir ?",
+      "texte": "Dans le doute, on en parle avant : un premier échange suffit à trouver le soin, ou la séance de kinésiologie, qui vous convient."
+    }
+  },
+  "parcours": {
+    "ouv": {
+      "surtitre": "Mon parcours",
+      "titre1": "De la comptabilité",
+      "titre2": "à l’",
+      "titre2b": "écoute",
+      "titre3": "du corps.",
+      "texte": "Dix ans d’expertise comptable, deux enfants, six ans d’instruction en famille, deux formations de deux ans : chaque étape nourrit ma façon d’accompagner.",
+      "info": "Kinésiologue certifiée · membre du Syndicat National des Kinésiologues",
+      "alt": "Ludivine Martins en séance avec une cliente, au cabinet",
+      "c1": "d’expertise comptable",
+      "c2": "de Parentalité Créative",
+      "c3": "d’instruction en famille",
+      "c4": "de cursus en kinésiologie",
+      "ans": "ans"
+    },
+    "chemin": {
+      "surtitre": "Le chemin",
+      "titre": "Étape par étape.",
+      "e1": "Dix ans en cabinet d’expertise comptable",
+      "e1t": "J’accompagnais des entrepreneurs et des structures exigeantes. J’en garde de la rigueur et une bonne compréhension des mécanismes du stress et de la performance.",
+      "e1alt": "Un sac de travail posé sur une chaise et une tasse de thé, le soir",
+      "e2": "La naissance de mon premier enfant",
+      "e2t": "Je décide alors de me consacrer à l’aide aux autres.",
+      "e2alt": "Un petit gilet de naissance et un bonnet tricoté posés sur du lin",
+      "e3": "La Parentalité Créative",
+      "e3t": "Deux ans de formation auprès de Catherine Dumonteil-Kremer, sa créatrice, achevés en 2017 : des relations harmonieuses, fondées sur le respect mutuel et la communication bienveillante.",
+      "e3alt": "Des bottes d’adulte et des bottes d’enfant côte à côte",
+      "e4": "Six ans d’instruction en famille",
+      "e4t": "Pour mes enfants : une pédagogie adaptée à chacun.",
+      "e4alt": "Des bottes de pluie jaunes et un petit sac à dos près d’une porte",
+      "e5": "Ma deuxième grossesse",
+      "e5t": "C’est à ce moment que je découvre la kinésiologie.",
+      "e5alt": "Silhouette d’un ventre de femme enceinte devant une fenêtre",
+      "e6": "Deux ans à l’EKTC",
+      "e6t": "Le cursus de l’École de Kinésiologie et Techniques Complémentaires, jusqu’à la certification, puis les formations Raconte-moi mon histoire et CellRelease®.",
+      "e6alt": "Une main posée sur un avant-bras, sur fond bleu canard",
+      "e7": "Aujourd’hui, au cabinet",
+      "e7t": "Je reçois les tout-petits, les enfants, les adolescents et les adultes au centre de Rouen, rue de la Seille.",
+      "e7alt": "Le cabinet : table de soin et grande fenêtre en arc"
+    },
+    "apport": {
+      "surtitre": "Ce que j’apporte",
+      "titre": "Écouter, puis",
+      "titre2": "outiller.",
+      "comp": "En séance",
+      "c1": "Écoute active",
+      "c2": "Gestion des émotions",
+      "c3": "Résolution de conflits",
+      "c4": "Relations saines",
+      "val": "Mon cadre",
+      "v1": "Non-jugement",
+      "v2": "Pas de pression",
+      "v3": "Douceur",
+      "v4": "Respect",
+      "v5": "Bienveillance",
+      "v6": "Confiance"
+    },
+    "cadre": {
+      "titre": "Un engagement clair",
+      "t1": "Membre du Syndicat National des Kinésiologues (n° 2-12-23-705).",
+      "t2": "La kinésiologie est une méthode complémentaire : je ne pose aucun diagnostic et je travaille, si besoin, en lien avec d’autres professionnels de santé."
+    },
+    "fin": {
+      "titre": "Faisons connaissance.",
+      "texte": "Un premier échange, par téléphone ou au cabinet, pour voir ensemble ce dont vous avez besoin."
+    }
   }
 }

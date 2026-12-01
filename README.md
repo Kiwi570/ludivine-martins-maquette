@@ -10,10 +10,12 @@ Adresse prévue : https://ludivine-martins-maquette.vercel.app (site actuel : ht
 | Kinésiologie | `/kinesiologie` | Écran partagé, photo pleine hauteur, fil tendu qui vibre au défilement |
 | Raconte-moi mon histoire | `/raconte-moi-mon-histoire` | Grand titre centré, figurines en bois qui se rangent en famille sur un tapis |
 | Parentalité | `/accompagnement-parental` | Photo plein cadre d’une cuisine familiale, carte de texte à gauche |
+| Soins complémentaires | `/soins-complementaires` | Grand titre et triptyque des trois soins, puis une fiche par soin (v2) |
+| Parcours | `/parcours` | Chiffres en grand, photo de séance, chemin en sept étapes le long du fil (v2) |
 | Rendez-vous | `/rendez-vous` | Numéro en très grand, trois façons de réserver, formulaire simulé en étapes |
 | Page introuvable | `/404` | Pelote de fil rouge déroulée |
 
-Pages du site actuel non reprises en v1 (disponibles en v2) : Parcours (résumé dans l’accueil : « Qui suis-je ? »), CellRelease, LaHoChi, Réflexologie crânio-sacrée (cartes avec durée et prix dans l’accueil, tarifs complets sur Rendez-vous).
+Depuis la v2, toutes les pages du site actuel sont reprises : CellRelease, LaHoChi et Réflexologie crânio-sacrée sont réunies sur une seule page, Soins complémentaires.
 
 ## À fournir par la cliente (à compléter)
 - Mentions légales : éditrice (nom, adresse, SIRET 838 752 798 00028 à confirmer), hébergeur Vercel Inc. (adresse à vérifier au moment de la mise en ligne), médiateur de la consommation (repris du site actuel), crédits.

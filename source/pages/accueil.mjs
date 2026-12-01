@@ -133,7 +133,7 @@ export default (c) => html`
         <h3>${c.t(`accueil.soins.${k}Titre`)}</h3>
         <p class="soin-prix"><strong data-prix>${p}</strong> · ${d}</p>
         <p>${c.t(`accueil.soins.${k}Texte`)}</p>
-        ${k === 'p' ? c.lien('parentalite', { classe: 'lien-fleche', texte: c.t('accueil.soins.pLien') }) : c.lien('rendez-vous', { ancre: 'message', params: `approche=${img}`, classe: 'lien-fleche', texte: c.t('accueil.soins.demander') })}
+        ${k === 'p' ? c.lien('parentalite', { classe: 'lien-fleche', texte: c.t('accueil.soins.pLien') }) : c.lien('soins', { ancre: img, classe: 'lien-fleche', texte: c.t('accueil.soins.plus') })}
       </div>
     </li>`)}
   </ul>
@@ -148,6 +148,7 @@ export default (c) => html`
       ${surtitre(c.t('accueil.qui.surtitre'))}
       <h2 class="titre-section" data-anime="lignes">${c.t('accueil.qui.titre1')} <em>${c.t('accueil.qui.titre2')}</em></h2>
       <p class="qui-intro">${c.t('accueil.qui.texte')}</p>
+      ${c.lien('parcours', { classe: 'lien-fleche', texte: c.t('accueil.qui.lien') })}
     </div>
   </div>
   <div class="conteneur frise" role="region" aria-label="${c.s('accueil.qui.region')}">

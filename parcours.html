@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr" data-v="2" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mon parcours : Ludivine Martins, kinésiologue à Rouen</title>
+<meta name="description" content="De l’expertise comptable à la kinésiologie : Parentalité Créative, instruction en famille, EKTC. Le parcours et les valeurs de Ludivine Martins.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ludivine-martins-maquette.vercel.app/parcours">
+<style>:root{--fond:#F6E9E4;--texte:#2B1A26;--voile-fond:#351B2E;--ouverture-fond:#351B2E;--menu-fond:#F6E9E4}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
+<meta name="theme-color" content="#F6E9E4">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ludivine Martins">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Mon parcours : Ludivine Martins, kinésiologue à Rouen">
+<meta property="og:description" content="De l’expertise comptable à la kinésiologie : Parentalité Créative, instruction en famille, EKTC. Le parcours et les valeurs de Ludivine Martins.">
+<meta property="og:url" content="https://ludivine-martins-maquette.vercel.app/parcours">
+<meta property="og:image" content="https://ludivine-martins-maquette.vercel.app/assets/partage/parcours-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le parcours de Ludivine Martins">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Ludivine Martins, kinésiologue","url":"https://ludivine-martins-maquette.vercel.app/","telephone":"+33625627825","email":"contact@ludivine-martins.fr","address":{"@type":"PostalAddress","streetAddress":"6 rue de la Seille","postalCode":"76000","addressLocality":"Rouen","addressCountry":"FR"},"priceRange":"70 € à 90 €","paymentAccepted":"Espèces, chèque, carte bancaire, Wero","description":"Kinésiologie, Raconte-moi mon histoire, accompagnement parental, CellRelease, LaHoChi et réflexologie crânio-sacrée, pour les enfants, les adolescents et les adultes, au centre de Rouen."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-ludivine-240.webp" alt="" width="96" height="96"><span data-voile-libelle>Parcours</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-ludivine-480.webp" alt="" width="132" height="132" data-ouverture-objet>
+  <p class="ouverture-nom">Ludivine Martins</p>
+  <svg class="ouverture-fil" viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M4 20 C 90 20, 120 4, 160 12 C 200 20, 170 36, 150 28 C 130 20, 180 6, 220 18 C 260 30, 320 20, 396 20" fill="none" stroke="#F2B6B0" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <p class="ouverture-ligne">Kinésiologue à Rouen</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Ludivine Martins, accueil">
+      <img src="/assets/images/logo-ludivine-240.webp" alt="" width="48" height="48"><span class="entete-nom"><span>Ludivine Martins</span><small>Kinésiologue à Rouen</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/kinesiologie" data-libelle="Kinésiologie">Kinésiologie</a></li><li><a href="/raconte-moi-mon-histoire" data-libelle="Raconte-moi mon histoire">Raconte-moi mon histoire</a></li><li><a href="/accompagnement-parental" data-libelle="Parentalité">Parentalité</a></li><li><a href="/soins-complementaires" data-libelle="Soins">Soins</a></li><li><a href="/parcours" data-libelle="Parcours" aria-current="page">Parcours</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous">Rendez-vous</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/rendez-vous#reserver" data-libelle="Rendez-vous">Prendre rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/kinesiologie" class="menu-lien" data-libelle="Kinésiologie">Kinésiologie</a></li><li style="--i:2"><a href="/raconte-moi-mon-histoire" class="menu-lien" data-libelle="Raconte-moi mon histoire">Raconte-moi mon histoire</a></li><li style="--i:3"><a href="/accompagnement-parental" class="menu-lien" data-libelle="Parentalité">Parentalité</a></li><li style="--i:4"><a href="/soins-complementaires" class="menu-lien" data-libelle="Soins">Soins</a></li><li style="--i:5"><a href="/parcours" class="menu-lien" data-libelle="Parcours" aria-current="page">Parcours</a></li><li style="--i:6"><a href="/rendez-vous" class="menu-lien" data-libelle="Rendez-vous">Rendez-vous</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="https://www.resalib.fr/praticien/77470-ludivine-martins-kinesiologue-rouen" target="_blank" rel="noopener" aria-label="Réserver sur Resalib (nouvel onglet)">Réserver sur Resalib</a> <a class="bouton bouton--contour" href="tel:+33625627825">Appeler 06 25 62 78 25</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-parcours" id="debut">
+  <div class="conteneur ouv-parcours-grille">
+    <div class="ouv-parcours-texte">
+      <p class="surtitre" data-anime="gsap"><span class="surtitre-fil" aria-hidden="true"></span>Mon parcours</p>
+      <h1 class="ouv-titre ouv-titre--page" data-anime="gsap">
+        <span class="l-m"><span class="l">De la comptabilité</span></span>
+        <span class="l-m"><span class="l">à l’<em>écoute</em></span></span>
+        <span class="l-m"><span class="l">du corps.</span></span>
+      </h1>
+      <p class="ouv-intro masque-ecran-bas" data-anime="gsap">Dix ans d’expertise comptable, deux enfants, six ans d’instruction en famille, deux formations de deux ans : chaque étape nourrit ma façon d’accompagner.</p>
+      <div class="ouv-actions" data-anime="gsap">
+        <p class="ouv-boutons"><a href="/rendez-vous#reserver" class="bouton" data-libelle="Rendez-vous" data-action-principale data-survol="magnetique">Prendre rendez-vous</a></p>
+        <p class="info-cle" data-info-cle>Kinésiologue certifiée · membre du Syndicat National des Kinésiologues</p>
+      </div>
+    </div>
+    <figure class="media ouv-parcours-media ouv-zoom" data-iris-centre data-effet="respire" style="--cadrage:45% 50%">
+  <picture>
+    <img src="/assets/images/portrait-2-1056.webp" srcset="/assets/images/portrait-2-480.webp 480w, /assets/images/portrait-2-800.webp 800w, /assets/images/portrait-2-1056.webp 1056w" sizes="(max-width: 760px) 80vw, 36vw" alt="Ludivine Martins en séance avec une cliente, au cabinet" width="1056" height="1320" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <ul class="conteneur chiffres-parcours" data-effet="chiffres-parcours">
+    <li><strong class="chiffre-parcours"><span data-compteur="10">10</span> ans</strong><span>d’expertise comptable</span></li><li><strong class="chiffre-parcours"><span data-compteur="2">2</span> ans</strong><span>de Parentalité Créative</span></li><li><strong class="chiffre-parcours"><span data-compteur="6">6</span> ans</strong><span>d’instruction en famille</span></li><li><strong class="chiffre-parcours"><span data-compteur="2">2</span> ans</strong><span>de cursus en kinésiologie</span></li>
+  </ul>
+</section>
+<section class="chemin" id="chemin">
+  <div class="conteneur">
+    <p class="surtitre"><span class="surtitre-fil" aria-hidden="true"></span>Le chemin</p>
+    <h2 class="titre-section" data-anime="lignes">Étape par étape.</h2>
+  </div>
+  <div class="conteneur chemin-corps">
+    <svg class="chemin-fil" viewBox="0 0 60 1000" preserveAspectRatio="none" aria-hidden="true" data-visuel data-fx="trace"><path d="M30 0 C 10 80, 50 140, 30 220 S 10 360, 30 440 S 50 580, 30 660 S 10 800, 30 880 S 40 960, 30 1000" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    <ol class="chemin-liste">
+      <li class="chemin-etape" id="etape-1">
+        <div class="chemin-texte" data-anime>
+          <p class="chemin-repere">10 ans</p>
+          <h3>Dix ans en cabinet d’expertise comptable</h3>
+          <p>J’accompagnais des entrepreneurs et des structures exigeantes. J’en garde de la rigueur et une bonne compréhension des mécanismes du stress et de la performance.</p>
+        </div>
+        <figure class="media chemin-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/ages-adulte-1600.webp" srcset="/assets/images/grok/ages-adulte-1024.webp 1024w, /assets/images/grok/ages-adulte-1168.webp 1168w, /assets/images/grok/ages-adulte-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 30vw" alt="Un sac de travail posé sur une chaise et une tasse de thé, le soir" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      </li><li class="chemin-etape chemin-etape--b" id="etape-2">
+        <div class="chemin-texte" data-anime>
+          <p class="chemin-repere">1er enfant</p>
+          <h3>La naissance de mon premier enfant</h3>
+          <p>Je décide alors de me consacrer à l’aide aux autres.</p>
+        </div>
+        <figure class="media chemin-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/raconte-naissance-1600.webp" srcset="/assets/images/grok/raconte-naissance-1024.webp 1024w, /assets/images/grok/raconte-naissance-1168.webp 1168w, /assets/images/grok/raconte-naissance-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 30vw" alt="Un petit gilet de naissance et un bonnet tricoté posés sur du lin" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      </li><li class="chemin-etape" id="etape-3">
+        <div class="chemin-texte" data-anime>
+          <p class="chemin-repere">2017</p>
+          <h3>La Parentalité Créative</h3>
+          <p>Deux ans de formation auprès de Catherine Dumonteil-Kremer, sa créatrice, achevés en 2017 : des relations harmonieuses, fondées sur le respect mutuel et la communication bienveillante.</p>
+        </div>
+        <figure class="media chemin-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/soin-parentalite-1168.webp" srcset="/assets/images/grok/soin-parentalite-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 30vw" alt="Des bottes d’adulte et des bottes d’enfant côte à côte" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      </li><li class="chemin-etape chemin-etape--b" id="etape-4">
+        <div class="chemin-texte" data-anime>
+          <p class="chemin-repere">6 ans</p>
+          <h3>Six ans d’instruction en famille</h3>
+          <p>Pour mes enfants : une pédagogie adaptée à chacun.</p>
+        </div>
+        <figure class="media chemin-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/ages-enfant-1600.webp" srcset="/assets/images/grok/ages-enfant-1024.webp 1024w, /assets/images/grok/ages-enfant-1168.webp 1168w, /assets/images/grok/ages-enfant-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 30vw" alt="Des bottes de pluie jaunes et un petit sac à dos près d’une porte" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      </li><li class="chemin-etape" id="etape-5">
+        <div class="chemin-texte" data-anime>
+          <p class="chemin-repere">2e grossesse</p>
+          <h3>Ma deuxième grossesse</h3>
+          <p>C’est à ce moment que je découvre la kinésiologie.</p>
+        </div>
+        <figure class="media chemin-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/ages-enceinte-1600.webp" srcset="/assets/images/grok/ages-enceinte-1024.webp 1024w, /assets/images/grok/ages-enceinte-1168.webp 1168w, /assets/images/grok/ages-enceinte-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 30vw" alt="Silhouette d’un ventre de femme enceinte devant une fenêtre" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      </li><li class="chemin-etape chemin-etape--b" id="etape-6">
+        <div class="chemin-texte" data-anime>
+          <p class="chemin-repere">EKTC</p>
+          <h3>Deux ans à l’EKTC</h3>
+          <p>Le cursus de l’École de Kinésiologie et Techniques Complémentaires, jusqu’à la certification, puis les formations Raconte-moi mon histoire et CellRelease®.</p>
+        </div>
+        <figure class="media chemin-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/mains-1600.webp" srcset="/assets/images/mains-1024.webp 1024w, /assets/images/mains-1168.webp 1168w, /assets/images/mains-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 30vw" alt="Une main posée sur un avant-bras, sur fond bleu canard" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li><li class="chemin-etape" id="etape-7">
+        <div class="chemin-texte" data-anime>
+          <p class="chemin-repere">Aujourd’hui</p>
+          <h3>Aujourd’hui, au cabinet</h3>
+          <p>Je reçois les tout-petits, les enfants, les adolescents et les adultes au centre de Rouen, rue de la Seille.</p>
+        </div>
+        <figure class="media chemin-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/cabinet-1600.webp" srcset="/assets/images/cabinet-1024.webp 1024w, /assets/images/cabinet-1168.webp 1168w, /assets/images/cabinet-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 30vw" alt="Le cabinet : table de soin et grande fenêtre en arc" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="apport bande-argile" id="apport">
+  <div class="conteneur apport-grille">
+    <div>
+      <p class="surtitre"><span class="surtitre-fil" aria-hidden="true"></span>Ce que j’apporte</p>
+      <h2 class="titre-section" data-anime="lignes">Écouter, puis <em>outiller.</em></h2>
+    </div>
+    <div class="apport-listes">
+      <div>
+        <h3>En séance</h3>
+        <ul class="pastilles" data-anime="cascade"><li>Écoute active</li><li>Gestion des émotions</li><li>Résolution de conflits</li><li>Relations saines</li></ul>
+      </div>
+      <div>
+        <h3>Mon cadre</h3>
+        <ul class="pastilles pastilles--b" data-anime="cascade"><li>Non-jugement</li><li>Pas de pression</li><li>Douceur</li><li>Respect</li><li>Bienveillance</li><li>Confiance</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cadre-parcours conteneur" id="engagement">
+  <div class="important" data-anime>
+    <svg class="important-noeud" viewBox="0 0 60 60" aria-hidden="true" data-visuel data-fx="trace"><path d="M8 40 C 18 40, 22 14, 32 18 C 42 22, 36 44, 28 38 C 20 32, 40 12, 52 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    <div>
+      <h2 class="h3">Un engagement clair</h2>
+      <p>Membre du Syndicat National des Kinésiologues (n° 2-12-23-705).</p>
+      <p>La kinésiologie est une méthode complémentaire : je ne pose aucun diagnostic et je travaille, si besoin, en lien avec d’autres professionnels de santé.</p>
+    </div>
+  </div>
+</section>
+<section class="appel-final" id="rendez-vous-final">
+  <div class="conteneur appel-grille">
+    <div>
+      <h2 class="appel-titre" data-anime="lignes">Faisons connaissance.</h2>
+      <svg class="fil-trace appel-fil" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true" data-visuel data-fx="trace"><path d="M2 40 C 120 40, 160 12, 220 18 C 290 26, 250 54, 222 44 C 196 34, 250 8, 310 22 C 380 38, 470 30, 598 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      <p class="appel-texte">Un premier échange, par téléphone ou au cabinet, pour voir ensemble ce dont vous avez besoin.</p>
+    </div>
+    <div class="appel-actions" data-anime="cascade">
+      <a class="bouton" href="https://www.resalib.fr/praticien/77470-ludivine-martins-kinesiologue-rouen" target="_blank" rel="noopener" aria-label="Réserver sur Resalib (nouvel onglet)" data-survol="magnetique">Réserver sur Resalib<svg class="icone-sortie" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 4 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+      <a class="bouton bouton--contour" href="tel:+33625627825" data-survol="magnetique">Appeler 06 25 62 78 25</a>
+      <a href="/rendez-vous#message" class="lien-fleche" data-libelle="Rendez-vous">Écrire un message</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo-ludivine-240.webp" alt="" width="64" height="64"><span>Ludivine Martins<small>Kinésiologue à Rouen</small></span></p>
+      <p>6 rue de la Seille, 76000 Rouen<br>Centre-ville, secteur Hôtel de Ville</p>
+      <p><a href="tel:+33625627825">06 25 62 78 25</a><br><span class="courriel" aria-label="Adresse e-mail à copier">contact@ludivine-martins.fr</span></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/kinesiologie" data-libelle="Kinésiologie">Kinésiologie</a></li><li><a href="/raconte-moi-mon-histoire" data-libelle="Raconte-moi mon histoire">Raconte-moi mon histoire</a></li><li><a href="/accompagnement-parental" data-libelle="Parentalité">Parentalité</a></li><li><a href="/soins-complementaires" data-libelle="Soins">Soins</a></li><li><a href="/parcours" data-libelle="Parcours" aria-current="page">Parcours</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous">Rendez-vous</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Ludivine</p>
+      <ul>
+        <li><a href="https://www.resalib.fr/praticien/77470-ludivine-martins-kinesiologue-rouen" target="_blank" rel="noopener" aria-label="Réserver sur Resalib (nouvel onglet)">Réserver sur Resalib</a></li>
+        <li><a href="https://www.instagram.com/ludivine_martins_kinesiologue/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/ludivinemartinsetreetdevenirparent" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.linkedin.com/in/ludivine-martins-b%C3%A9nard-6aa3b24b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-avert"><p>La kinésiologie et les soins proposés sont des méthodes complémentaires de bien-être : ils ne remplacent jamais un avis, un diagnostic ou un traitement médical.</p></div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · à compléter<br>Politique de confidentialité · à compléter</p>
+    <p>Membre du Syndicat National des Kinésiologues<br>Maquette de démonstration : formulaires simulés, aucune donnée n’est envoyée.</p>
+    <p>© Ludivine Martins</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33625627825">Appeler</a>
+  <a class="bouton" href="/rendez-vous#reserver" data-libelle="Rendez-vous">Rendez-vous</a>
+</div>
+</body>
+</html>

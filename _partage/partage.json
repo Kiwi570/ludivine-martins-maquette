@@ -72,6 +72,41 @@
       "recouvrement": 0
     },
     {
+      "page": "parcours",
+      "langue": "fr",
+      "fichier": "assets/partage/parcours-fr.jpg",
+      "gabarit": "droite",
+      "image": "portrait-2-1056.webp",
+      "poids": 69636,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
       "page": "parentalite",
       "langue": "fr",
       "fichier": "assets/partage/parentalite-fr.jpg",
@@ -166,6 +201,41 @@
           "y": 202,
           "l": 480,
           "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "soins",
+      "langue": "fr",
+      "fichier": "assets/partage/soins-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/soin-lahochi-1168.webp",
+      "poids": 64269,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
         },
         {
           "x": 64,
